@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171b1e"/>
+      <stop offset="100%" stop-color="#0d0f11"/>
+    </linearGradient>
+    <linearGradient id="tealAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34b3a3"/>
+      <stop offset="100%" stop-color="#2a9d8f"/>
+    </linearGradient>
+    <linearGradient id="orangeAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f08365"/>
+      <stop offset="100%" stop-color="#e76f51"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural Charcoal Slate Base -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="rgba(42,157,143,0.45)" stroke-width="1.5"/>
+
+  <!-- Subtle diagonal teal top highlight -->
+  <path d="M16 3.5 H48" stroke="url(#tealAccent)" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Geometric A (Chalk White + Terracotta Crossbar) -->
+  <path d="M12.5 47 L22.5 17 H28 L37.5 47 H31.8 L29.7 39.8 H20.4 L18.2 47 Z M21.9 35 H28.2 L25.1 24.4 Z" fill="#f2f4f5"/>
+  <rect x="21" y="34.2" width="8.2" height="3.8" rx="1" fill="url(#orangeAccent)"/>
+
+  <!-- Interlocked Geometric T (Mineral Teal) -->
+  <path d="M33.5 17 H52.5 V22.4 H45.8 V47 H40.1 V22.4 H33.5 Z" fill="url(#tealAccent)"/>
+
+  <!-- Cybersecurity Sentinel Pip -->
+  <circle cx="51" cy="44" r="3" fill="url(#orangeAccent)"/>
+</svg>
