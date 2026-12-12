@@ -81,25 +81,25 @@
   ];
 
   const CERTIFICATIONS = [
-    { id: 'gvpce-ideathon', issuer: 'GVPCE(A) IIC', name: '1st Prize — Innovation Ideathon (Q-PharmX)', date: 'Jul 2026', cat: 'national', credentialId: 'GVPCE-IIC-2026-1ST', pdf: 'certificates/gvpce-ideathon.pdf', details: 'Awarded 1st Prize for innovative technical architecture in Quantum Drug Discovery (Q-PharmX).' },
-    { id: 'infosys-intern', issuer: 'INFOSYS SPRINGBOARD', name: 'Internship 7.0 (B2) — ClipMind AI Video Summarization', date: 'Jul–Sep 2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'certificates/infosys-internship.pdf', details: 'Built ClipMind AI for automated video summarization and intelligent key moment detection.' },
-    { id: 'gsa-sem1', issuer: 'GOOGLE • COMMUNIQUE', name: 'Google Student Ambassador — Semester 1 Recognition', date: 'Nov 2026', cat: 'national', pdf: 'certificates/gsa-sem1.pdf', details: 'Recognized for outstanding campus developer leadership representing #TeamGemini at GMRIT.' },
-    { id: 'nptel-genai', issuer: 'NPTEL • IIT GUWAHATI', name: 'Generative AI for Computer Vision (Elite Silver 81%)', date: 'Jul–Oct 2026', cat: 'ai-quantum', credentialId: 'NPTEL26CS104S1067700751', pdf: 'certificates/nptel-genai-cv.pdf', details: '12-week IIT Guwahati course: 25/25 in online assignments and 81% consolidated across 6,341 candidates.' },
-    { id: 'nptel-se', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Software Engineering (12 Weeks • 55%)', date: 'Jul–Oct 2026', cat: 'core-dev', credentialId: 'NPTEL26CS151S767700213', pdf: 'certificates/nptel-software-eng.pdf', details: '12-week IIT Kharagpur course (22.91/25 online assignments) covering SDLC, architecture, and testing.' },
-    { id: 'nptel-os', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Operating System Fundamentals (12 Weeks • 57%)', date: 'Jul–Oct 2025', cat: 'core-dev', credentialId: 'NPTEL25CS141S1272601058', pdf: 'certificates/nptel-os.pdf', details: '12-week IIT Kharagpur course (22.16/25 online assignments) covering processes, scheduling, and memory.' },
-    { id: 'nptel-entrepreneurship', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Entrepreneurship Essentials (12 Weeks • 57%)', date: 'Jan–Apr 2026', cat: 'core-dev', credentialId: 'NPTEL26GE30S1168400039', pdf: 'certificates/nptel-entrepreneurship.pdf', details: '12-week IIT Kharagpur course (23.44/25 online assignments) on venture modeling and startup execution.' },
-    { id: 'google-cyber', issuer: 'GOOGLE • COURSERA', name: 'Foundations of Cybersecurity', date: 'Apr 2026', cat: 'security-cloud', credentialId: 'LTBPECPDW8CI', verifyUrl: 'https://coursera.org/verify/LTBPECPDW8CI', pdf: 'certificates/google-cybersecurity.pdf', details: 'Authorized by Google on Coursera covering security frameworks, SIEM, and threat landscapes.' },
-    { id: 'aws-cloud', issuer: 'AWS ACADEMY', name: 'Cloud Foundations — Graduate Training Badge', date: 'Oct 2026 • 20 hrs', cat: 'security-cloud', credentialId: 'BJdt7qeP', verifyUrl: 'https://www.credly.com/go/BJdt7qeP', pdf: 'certificates/aws-cloud-foundations.pdf', details: '20-hour AWS Academy Cloud Foundations curriculum covering IAM, compute, storage, and cloud architecture.' },
-    { id: 'ibm-cyber', issuer: 'IBM SKILLSBUILD', name: 'Getting Started with Cybersecurity', date: 'Sep 2026', cat: 'security-cloud', credentialId: 'cd0498ba-1425-4282-8885-68e4e97c2816', verifyUrl: 'https://www.credly.com/badges/cd0498ba-1425-4282-8885-68e4e97c2816', pdf: 'certificates/ibm-cybersecurity.pdf', details: 'Verified Credly credential covering defense-in-depth, threat analysis, and incident response.' },
-    { id: 'qubitech-quantum', issuer: 'QUBITECH • WISER • AQV', name: 'Quantum Fundamentals Program (1 Academic Credit)', date: 'Feb 2026', cat: 'ai-quantum', credentialId: '9A909B1C', pdf: 'certificates/qubitech-quantum.pdf', details: 'Foundation supporting Q-PharmX and GreenFleet Quantum route optimization.' },
-    { id: 'lt-ethical', issuer: 'L&T EDUTECH', name: 'Ethical Hacking Gateway (6 Courses • 34 Hours)', date: '2025–2026', cat: 'security-cloud', credentialId: 'LTE/EI/1000', pdf: 'certificates/lt-ethical-hacking.pdf', details: 'Hands-on security pathway covering vulnerability assessment and secure coding fundamentals.' },
-    { id: 'infosys-cyber', issuer: 'INFOSYS SPRINGBOARD', name: 'Cybersecurity Fundamentals Certification', date: 'Jan 2026', cat: 'security-cloud', verifyUrl: 'https://verify.onwingspan.com', pdf: 'certificates/infosys-cybersecurity.pdf', details: 'Cybersecurity certification verified via Infosys Springboard Wingspan.' },
-    { id: 'infosys-ai-suite', issuer: 'INFOSYS SPRINGBOARD', name: 'Principles of Generative AI & NLP Suite', date: '2025–2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'certificates/infosys-genai.pdf', details: 'AI engineering foundation supporting ClipMind AI video summarization.' },
-    { id: 'mongodb-suite', issuer: 'MONGODB • CREDLY', name: 'CRUD Operations in MongoDB', date: '2025–2026', cat: 'core-dev', pdf: 'certificates/mongodb-crud.pdf', details: 'Document modeling and indexing supporting Sri Lalitamba Nursery.' },
-    { id: 'lt-dev', issuer: 'L&T EDUTECH', name: 'Python Challenge Series (Real-World Problems)', date: '2025–2026', cat: 'core-dev', credentialId: 'LTE/EI/1000', pdf: 'certificates/lt-python-challenge.pdf', details: 'Python problem solving supporting backend and quantum pipelines.' },
-    { id: 'isro-bah', issuer: 'ISRO • ANTARKISH HACKATHON', name: 'ISRO Bharatiya Antariksh Hackathon 2026', date: '2026', cat: 'national', credentialId: '2026H2S06BAH-P17823', pdf: 'certificates/isro-bah-2026.pdf', details: 'National aerospace and deep-tech hackathon submission.' },
-    { id: 'et-ai', issuer: 'ECONOMIC TIMES', name: 'ET AI Hackathon 2.0 Participant', date: '2026', cat: 'national', pdf: 'certificates/et-ai-hackathon.pdf', details: 'National AI innovation hackathon submission.' },
-    { id: 'hackyatra', issuer: 'HACKYATRA • NSRIT', name: 'HackYatra Hackathon Team Lead', date: '2026', cat: 'national', credentialId: 'HY26-EBEA54', pdf: 'certificates/hackyatra.pdf', details: 'Team leadership in civic tech and rapid prototyping.' }
+    { id: 'gvpce-ideathon', issuer: 'GVPCE(A) IIC', name: '1st Prize — Innovation Ideathon (Q-PharmX)', date: 'Jul 2026', cat: 'national', credentialId: 'GVPCE-IIC-2026-1ST', pdf: 'assets/certificates/gvpce-ideathon.pdf', details: 'Awarded 1st Prize for innovative technical architecture in Quantum Drug Discovery (Q-PharmX).' },
+    { id: 'infosys-intern', issuer: 'INFOSYS SPRINGBOARD', name: 'Internship 7.0 (B2) — ClipMind AI Video Summarization', date: 'Jul–Sep 2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-internship.pdf', details: 'Built ClipMind AI for automated video summarization and intelligent key moment detection.' },
+    { id: 'gsa-sem1', issuer: 'GOOGLE • COMMUNIQUE', name: 'Google Student Ambassador — Semester 1 Recognition', date: 'Nov 2026', cat: 'national', pdf: 'assets/certificates/gsa-sem1.pdf', details: 'Recognized for outstanding campus developer leadership representing #TeamGemini at GMRIT.' },
+    { id: 'nptel-genai', issuer: 'NPTEL • IIT GUWAHATI', name: 'Generative AI for Computer Vision (Elite Silver 81%)', date: 'Jul–Oct 2026', cat: 'ai-quantum', credentialId: 'NPTEL26CS104S1067700751', pdf: 'assets/certificates/nptel-genai-cv.pdf', details: '12-week IIT Guwahati course: 25/25 in online assignments and 81% consolidated across 6,341 candidates.' },
+    { id: 'nptel-se', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Software Engineering (12 Weeks • 55%)', date: 'Jul–Oct 2026', cat: 'core-dev', credentialId: 'NPTEL26CS151S767700213', pdf: 'assets/certificates/nptel-software-eng.pdf', details: '12-week IIT Kharagpur course (22.91/25 online assignments) covering SDLC, architecture, and testing.' },
+    { id: 'nptel-os', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Operating System Fundamentals (12 Weeks • 57%)', date: 'Jul–Oct 2025', cat: 'core-dev', credentialId: 'NPTEL25CS141S1272601058', pdf: 'assets/certificates/nptel-os.pdf', details: '12-week IIT Kharagpur course (22.16/25 online assignments) covering processes, scheduling, and memory.' },
+    { id: 'nptel-entrepreneurship', issuer: 'NPTEL • IIT KHARAGPUR', name: 'Entrepreneurship Essentials (12 Weeks • 57%)', date: 'Jan–Apr 2026', cat: 'core-dev', credentialId: 'NPTEL26GE30S1168400039', pdf: 'assets/certificates/nptel-entrepreneurship.pdf', details: '12-week IIT Kharagpur course (23.44/25 online assignments) on venture modeling and startup execution.' },
+    { id: 'google-cyber', issuer: 'GOOGLE • COURSERA', name: 'Foundations of Cybersecurity', date: 'Apr 2026', cat: 'security-cloud', credentialId: 'LTBPECPDW8CI', verifyUrl: 'https://coursera.org/verify/LTBPECPDW8CI', pdf: 'assets/certificates/google-cybersecurity.pdf', details: 'Authorized by Google on Coursera covering security frameworks, SIEM, and threat landscapes.' },
+    { id: 'aws-cloud', issuer: 'AWS ACADEMY', name: 'Cloud Foundations — Graduate Training Badge', date: 'Oct 2026 • 20 hrs', cat: 'security-cloud', credentialId: 'BJdt7qeP', verifyUrl: 'https://www.credly.com/go/BJdt7qeP', pdf: 'assets/certificates/aws-cloud-foundations.pdf', details: '20-hour AWS Academy Cloud Foundations curriculum covering IAM, compute, storage, and cloud architecture.' },
+    { id: 'ibm-cyber', issuer: 'IBM SKILLSBUILD', name: 'Getting Started with Cybersecurity', date: 'Sep 2026', cat: 'security-cloud', credentialId: 'cd0498ba-1425-4282-8885-68e4e97c2816', verifyUrl: 'https://www.credly.com/badges/cd0498ba-1425-4282-8885-68e4e97c2816', pdf: 'assets/certificates/ibm-cybersecurity.pdf', details: 'Verified Credly credential covering defense-in-depth, threat analysis, and incident response.' },
+    { id: 'qubitech-quantum', issuer: 'QUBITECH • WISER • AQV', name: 'Quantum Fundamentals Program (1 Academic Credit)', date: 'Feb 2026', cat: 'ai-quantum', credentialId: '9A909B1C', pdf: 'assets/certificates/qubitech-quantum.pdf', details: 'Foundation supporting Q-PharmX and GreenFleet Quantum route optimization.' },
+    { id: 'lt-ethical', issuer: 'L&T EDUTECH', name: 'Ethical Hacking Gateway (6 Courses • 34 Hours)', date: '2025–2026', cat: 'security-cloud', credentialId: 'LTE/EI/1000', pdf: 'assets/certificates/lt-ethical-hacking.pdf', details: 'Hands-on security pathway covering vulnerability assessment and secure coding fundamentals.' },
+    { id: 'infosys-cyber', issuer: 'INFOSYS SPRINGBOARD', name: 'Cybersecurity Fundamentals Certification', date: 'Jan 2026', cat: 'security-cloud', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-cybersecurity.pdf', details: 'Cybersecurity certification verified via Infosys Springboard Wingspan.' },
+    { id: 'infosys-ai-suite', issuer: 'INFOSYS SPRINGBOARD', name: 'Principles of Generative AI & NLP Suite', date: '2025–2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-genai.pdf', details: 'AI engineering foundation supporting ClipMind AI video summarization.' },
+    { id: 'mongodb-suite', issuer: 'MONGODB • CREDLY', name: 'CRUD Operations in MongoDB', date: '2025–2026', cat: 'core-dev', pdf: 'assets/certificates/mongodb-crud.pdf', details: 'Document modeling and indexing supporting Sri Lalitamba Nursery.' },
+    { id: 'lt-dev', issuer: 'L&T EDUTECH', name: 'Python Challenge Series (Real-World Problems)', date: '2025–2026', cat: 'core-dev', credentialId: 'LTE/EI/1000', pdf: 'assets/certificates/lt-python-challenge.pdf', details: 'Python problem solving supporting backend and quantum pipelines.' },
+    { id: 'isro-bah', issuer: 'ISRO • ANTARKISH HACKATHON', name: 'ISRO Bharatiya Antariksh Hackathon 2026', date: '2026', cat: 'national', credentialId: '2026H2S06BAH-P17823', pdf: 'assets/certificates/isro-bah-2026.pdf', details: 'National aerospace and deep-tech hackathon submission.' },
+    { id: 'et-ai', issuer: 'ECONOMIC TIMES', name: 'ET AI Hackathon 2.0 Participant', date: '2026', cat: 'national', pdf: 'assets/certificates/et-ai-hackathon.pdf', details: 'National AI innovation hackathon submission.' },
+    { id: 'hackyatra', issuer: 'HACKYATRA • NSRIT', name: 'HackYatra Hackathon Team Lead', date: '2026', cat: 'national', credentialId: 'HY26-EBEA54', pdf: 'assets/certificates/hackyatra.pdf', details: 'Team leadership in civic tech and rapid prototyping.' }
   ];
 
   const SKILL_CATEGORIES = [
@@ -218,7 +218,7 @@
       title: 'SRI LALITAMBA NURSERY',
       summary: 'Live botanical nursery POS, stock tracking & PDF billing web platform at lalitambanursery.co.in.',
       stack: ['MongoDB', 'Web POS'],
-      image: 'nursery-preview.webp',
+      image: 'assets/images/nursery-preview.webp',
       live: 'https://lalitambanursery.co.in/',
       github: 'https://github.com/thrinadh2005/lalitambanursery',
       highlights: [
@@ -236,7 +236,7 @@
       title: 'GMRIT ACADEMIC PORTAL',
       summary: 'AR23 & GMRITDU-26 marks & CGPA predictor PWA serving 2,721+ organic student users.',
       stack: ['React', 'Serverless PWAs'],
-      image: 'marks-preview.webp',
+      image: 'assets/images/marks-preview.webp',
       live: 'https://gmritmarks.vercel.app/',
       github: 'https://github.com/thrinadh2005/markscalculator',
       highlights: [
@@ -1384,10 +1384,10 @@
       <span class="eyebrow-crimson">OFFICIAL CURRICULUM VITAE</span>
       <h2 id="modal-title" class="display-heading" style="margin-top:6px;">ADABALA VENKATA THRINADH &mdash; RESUME</h2>
       <div class="hero-cta-row" style="margin-top:10px;">
-        <a class="btn-crimson" href="Adabala%20Venkata%20Thrinadh_Resume.pdf" download="Adabala_Venkata_Thrinadh_Resume.pdf">&#8595; Download PDF</a>
-        <a class="btn-glass" href="Adabala%20Venkata%20Thrinadh_Resume.pdf" target="_blank" rel="noopener noreferrer">Open in New Tab &#8599;</a>
+        <a class="btn-crimson" href="assets/docs/Adabala%20Venkata%20Thrinadh_Resume.pdf" download="Adabala_Venkata_Thrinadh_Resume.pdf">&#8595; Download PDF</a>
+        <a class="btn-glass" href="assets/docs/Adabala%20Venkata%20Thrinadh_Resume.pdf" target="_blank" rel="noopener noreferrer">Open in New Tab &#8599;</a>
       </div>
-      <iframe class="modal-pdf-frame" src="Adabala%20Venkata%20Thrinadh_Resume.pdf" title="Adabala Venkata Thrinadh Resume PDF"></iframe>
+      <iframe class="modal-pdf-frame" src="assets/docs/Adabala%20Venkata%20Thrinadh_Resume.pdf" title="Adabala Venkata Thrinadh Resume PDF"></iframe>
     `);
   }
 
@@ -1437,7 +1437,7 @@
     openModal(`
       <span class="eyebrow-crimson">STARRING</span>
       <h2 id="modal-title" class="display-heading" style="margin-top:6px;">ADABALA VENKATA THRINADH</h2>
-      <img src="mypic.webp" alt="Adabala Venkata Thrinadh" style="width:100%; max-height:70dvh; object-fit:contain; border-radius:14px; margin-top:12px;">
+      <img src="assets/images/mypic.webp" alt="Adabala Venkata Thrinadh" style="width:100%; max-height:70dvh; object-fit:contain; border-radius:14px; margin-top:12px;">
     `);
   }
 

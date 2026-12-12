@@ -1,43 +1,33 @@
-# Portfolio Website - Adabala Venkata Thrinadh
+# Portfolio — Adabala Venkata Thrinadh
 
-A blazing fast, responsive, and modern personal portfolio website built with vanilla HTML, CSS, and JavaScript. Designed with a focus on clean aesthetics, accessibility, and performance.
+Interactive, responsive personal portfolio built with vanilla HTML, CSS, and JavaScript, featuring an architectural drafting blueprint theme, dual Dark/Daylight modes, voice assistant & guided walkthrough, and verified credentials.
 
-## 🚀 Features
+## Key Features
 
-- **Modern Design**: Clean glassmorphism UI with smooth animations and transitions.
-- **Responsive**: Fully responsive layout that looks great on mobile, tablet, and desktop.
-- **Dark/Light Mode**: User-preference aware theme toggle with persistent storage.
-- **Interactive Elements**: Custom cursor effects (tilt), smooth scrolling, and dynamic filtering.
-- **Performance**: Optimized assets and minimal dependencies for fast load times.
+- **Architectural Theme & Dual Modes**: Matte Obsidian + Mineral Teal dark canvas and Misty Coastal Slate daylight mode over an SVG drafting & isometric blueprint backdrop.
+- **Voice Assistant & Guided Tour**: Built-in Web Speech voice narration (`Play Intro`) and hands-free microphone voice commands (`Voice Assistant` button in the navbar).
+- **Interactive Modules**: Viewer profile switcher (`Thrinadh`, `Recruiter`, `Developer`, `Innovator`), Command Palette (`Ctrl+K` / `Cmd+K`), 7 curated Originals with live & GitHub links, auto-rotating 5-Season journey, and 20+ verified certificate previews.
+- **Responsive Design**: Verified across 360px mobile through 1920px+ widescreen displays.
 
-## 🛠 Tech Stack
-
-- **HTML5**: Semantic structure.
-- **CSS3**: Custom properties (variables), Flexbox, Grid, and Animations.
-- **JavaScript (ES6+)**: Interactive logic without heavy frameworks.
-- **Bootstrap Icons**: For consistent iconography.
-- **Google Fonts**: Outfit & JetBrains Mono for typography.
-
-## 📂 Project Structure
+## Folder Structure
 
 ```
-/
-├── index.html      # Main entry point
-├── styles.css      # Custom styling and design system
-├── script.js       # Logic for theme, animations, and interactions
-├── mypic.webp      # Profile image
-└── README.md       # Project documentation
+.
+├── index.html                   # Portfolio layout & modals
+├── styles.css                   # Design tokens, responsive grid & motion
+├── script.js                    # State, data, voice engine & interactivity
+├── assets/
+│   ├── icons/                   # Custom AT favicon SVG & PNGs
+│   ├── images/                  # Optimized WebP portrait & project previews
+│   ├── docs/                    # 1-page A4 Resume PDF
+│   └── certificates/            # Verified certificate PDFs & WebP previews
+├── vercel.json                  # Deployment configuration
+├── .vercelignore
+├── .gitignore
+├── .nojekyll
+└── README.md
 ```
 
-## 🔧 Setup & Usage
+## Setup
 
-Simply open `index.html` in any modern web browser to view the site. No build process required!
-
-To modify the content:
-1. Edit `index.html` for text and structure.
-2. Edit `styles.css` to tweak colors and layout.
-3. Edit `script.js` for interaction logic.
-
-## 📄 License
-
-This project is open source and available under the content of Adabala Venkata Thrinadh.
+Serve the root folder statically or deploy directly to Vercel / GitHub Pages—no build step required.

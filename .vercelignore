@@ -1,6 +1,4 @@
 *.zip
-RESUME.docx
+*.docx
 *.png
-!favicon.png
-!favicon-32x32.png
-!apple-touch-icon.png
+!assets/icons/*.png
