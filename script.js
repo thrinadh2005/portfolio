@@ -424,8 +424,20 @@
   function initIntroAndGate() {
     const intro = $('#intro-screen');
     const gate = $('#profile-gate');
+    const ringWrap = $('#intro-ring-wrap');
+    const ringArc = $('#intro-ring-arc');
+    const ringCount = $('#intro-ring-count');
+    const showcase = $('#intro-showcase');
+    const bgWordWrap = $('.intro-bg-word-wrap', intro || document);
+    const stageEl = $('#intro-portrait-stage');
+    const enterBtn = $('#intro-enter-btn');
+
     const hasDeepHash = Boolean(window.location.hash && window.location.hash !== '#hero');
-    let autoTimer = null;
+    const prefersReduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const RING_LEN = 326.73;
+
+    let ringRaf = null;
+    let autoExitTimer = null;
 
     function triggerHeroEntrance() {
       const hero = $('#hero');
@@ -436,32 +448,84 @@
       $$('[data-reveal]', hero).forEach(el => el.classList.add('is-visible'));
     }
 
-    function openPortfolioReveal() {
-      clearTimeout(autoTimer);
-      if (!intro || intro.hidden) {
+    function clearIntroTimers() {
+      cancelAnimationFrame(ringRaf);
+      ringRaf = null;
+      clearTimeout(autoExitTimer);
+    }
+
+    function openProfileGateAfterIntro() {
+      if (!gate) {
         triggerHeroEntrance();
         return;
       }
+      gate.classList.remove('is-leaving');
+      gate.hidden = false;
+    }
+
+    function openPortfolioReveal() {
+      clearIntroTimers();
+      if (!intro || intro.hidden) {
+        openProfileGateAfterIntro();
+        return;
+      }
+      // Show profile gate underneath before fading out intro to avoid any Hero flash
+      openProfileGateAfterIntro();
       intro.classList.add('is-leaving');
       setTimeout(() => {
         intro.hidden = true;
-        intro.classList.remove('is-leaving');
-        triggerHeroEntrance();
-      }, 620);
+        intro.classList.remove('is-leaving', 'is-showcase');
+        ringWrap?.classList.remove('is-burst');
+        showcase?.classList.remove('is-active');
+      }, 560);
     }
 
-    function playOpeningSequence() {
-      if (!intro) return;
-      clearTimeout(autoTimer);
-      intro.classList.remove('is-leaving');
-      intro.hidden = false;
-      const bar = $('.intro-progress > span', intro);
-      if (bar) {
-        bar.style.animation = 'none';
-        void bar.offsetWidth;
-        bar.style.animation = '';
+    function enterShowcaseStage(isReplay) {
+      ringWrap?.classList.add('is-burst');
+      intro?.classList.add('is-showcase');
+      showcase?.classList.add('is-active');
+
+      if (!isReplay) {
+        autoExitTimer = setTimeout(() => {
+          if (!intro?.hidden) openPortfolioReveal();
+        }, 2150);
       }
-      autoTimer = setTimeout(openPortfolioReveal, 1100);
+    }
+
+    function playOpeningSequence(isReplay = false) {
+      if (!intro) return;
+      clearIntroTimers();
+      intro.hidden = false;
+      intro.classList.remove('is-leaving', 'is-showcase');
+      ringWrap?.classList.remove('is-burst');
+      showcase?.classList.remove('is-active');
+
+      if (prefersReduced) {
+        if (ringCount) ringCount.textContent = '100';
+        if (ringArc) ringArc.style.strokeDashoffset = '0';
+        enterShowcaseStage(true);
+        return;
+      }
+
+      if (ringArc) ringArc.style.strokeDashoffset = String(RING_LEN);
+      if (ringCount) ringCount.textContent = '000';
+
+      const duration = 900;
+      const start = performance.now();
+      const stepRing = (now) => {
+        if (intro.hidden) return;
+        const raw = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - raw, 3);
+        const pct = Math.round(eased * 100);
+        if (ringCount) ringCount.textContent = String(pct).padStart(3, '0');
+        if (ringArc) ringArc.style.strokeDashoffset = String(RING_LEN * (1 - eased));
+        if (raw < 1) {
+          ringRaf = requestAnimationFrame(stepRing);
+        } else {
+          enterShowcaseStage(isReplay);
+        }
+      };
+      ringRaf = requestAnimationFrame(stepRing);
     }
 
     if (hasDeepHash) {
@@ -470,14 +534,29 @@
       triggerHeroEntrance();
     } else {
       if (gate) gate.hidden = true;
-      playOpeningSequence();
+      playOpeningSequence(false);
     }
+
+    stageEl?.addEventListener('pointermove', (e) => {
+      if (!bgWordWrap) return;
+      const dx = ((e.clientX - window.innerWidth * 0.5) / window.innerWidth) * -14;
+      const dy = ((e.clientY - window.innerHeight * 0.5) / window.innerHeight) * -8;
+      bgWordWrap.style.transform = `translate3d(${dx.toFixed(1)}px, calc(-50% + ${dy.toFixed(1)}px), 0)`;
+    });
+
+    stageEl?.addEventListener('pointerleave', () => {
+      if (bgWordWrap) bgWordWrap.style.transform = '';
+    });
+
+    enterBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openPortfolioReveal();
+    });
 
     $('#skip-intro-btn')?.addEventListener('click', (e) => {
       e.stopPropagation();
       openPortfolioReveal();
     });
-    intro?.addEventListener('click', openPortfolioReveal);
 
     document.addEventListener('keydown', (e) => {
       if (intro && !intro.hidden && (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape')) {
@@ -511,6 +590,7 @@
       setTimeout(() => {
         gate.hidden = true;
         gate.classList.remove('is-leaving');
+        triggerHeroEntrance();
       }, 280);
     }
 
@@ -531,7 +611,7 @@
 
     $('#replay-intro-btn')?.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      playOpeningSequence();
+      playOpeningSequence(true);
     });
 
     $('#watch-again-btn')?.addEventListener('click', () => {

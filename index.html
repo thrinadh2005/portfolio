@@ -89,21 +89,44 @@
     <div id="top-progress-bar" class="top-progress-bar"></div>
   </div>
 
-  <!-- 1. Auto-Playing Architectural Aperture Opening (Unveils Hero Smoothly) -->
+  <!-- 1. Studio Portrait Opening (Circular Loader -> Revealed Portrait & Wordmark -> Profile Gate) -->
   <div id="intro-screen" class="intro-screen" role="presentation" aria-label="Portfolio Opening">
-    <div class="intro-shutter top" aria-hidden="true"></div>
-    <div class="intro-shutter bottom" aria-hidden="true"></div>
-    <div class="intro-ambient-grid" aria-hidden="true"></div>
-    <div class="intro-lightbeam" aria-hidden="true"></div>
-    <button id="skip-intro-btn" class="intro-skip" type="button">SKIP</button>
+    <div class="intro-studio-floor" aria-hidden="true"></div>
+    <div class="intro-lens-flare" aria-hidden="true"></div>
 
-    <div class="intro-stage intro-minimal">
-      <div class="intro-monogram">
-        <span class="t-badge">AT</span>
+    <div class="intro-topbar">
+      <div class="intro-brand-tag">
+        <span class="t-badge sm">AT</span>
+        <span>CYBERSECURITY &bull; FULL-STACK &bull; AI</span>
       </div>
-      <h1 class="intro-title">THRINADH</h1>
-      <p class="intro-sub">CYBERSECURITY &bull; FULL-STACK &bull; AI</p>
-      <div class="intro-progress" aria-hidden="true"><span></span></div>
+      <button id="skip-intro-btn" class="intro-skip" type="button">SKIP</button>
+    </div>
+
+    <!-- Stage 1: Circular Progress Ring (000 -> 100) -->
+    <div id="intro-ring-wrap" class="intro-ring-wrap">
+      <svg class="intro-ring-svg" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="intro-ring-track" cx="60" cy="60" r="52"></circle>
+        <circle id="intro-ring-arc" class="intro-ring-arc" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <span id="intro-ring-count" class="intro-ring-count">000</span>
+    </div>
+
+    <!-- Stage 2: Oversized Wordmark + Crisp Cutout Portrait -->
+    <div id="intro-showcase" class="intro-showcase">
+      <div class="intro-bg-word-wrap" aria-hidden="true">
+        <span class="intro-bg-word">THRINADH</span>
+      </div>
+
+      <div id="intro-portrait-stage" class="intro-portrait-stage">
+        <img id="intro-real-photo" class="intro-real-photo" src="assets/images/portrait-cutout.webp"
+          alt="Adabala Venkata Thrinadh">
+
+        <div class="intro-controls">
+          <button id="intro-enter-btn" class="intro-enter-btn" type="button">
+            ENTER PORTFOLIO &#8594;
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
