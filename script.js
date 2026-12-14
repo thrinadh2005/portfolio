@@ -1,6 +1,6 @@
 /* ==========================================================================
    ADABALA VENKATA THRINADH — Interactive Portfolio Engine & Motion FX
-   Curated strictly around the 7 flagship projects, Cybersecurity focus & verified certs
+   Curated strictly around the 6 flagship projects, Cybersecurity focus & verified certs
    ========================================================================== */
 
 (() => {
@@ -37,7 +37,7 @@
     { id: 'full-story', ep: 'EPISODE 01', wm: 'CV', title: 'THE FULL STORY', sub: 'Screenplay & PDF Resume', tone: 'violet' },
     { id: 'moments', ep: 'EPISODE 02', wm: '★', title: 'TOP MOMENTS', sub: '1st Prize & Credentials', tone: 'crimson' },
     { id: 'skills', ep: 'EPISODE 03', wm: '{}', title: 'MY SKILL UNIVERSE', sub: 'Streamlined Core Stack', tone: 'blue' },
-    { id: 'originals', ep: 'EPISODE 04', wm: '07', title: 'ORIGINALS', sub: '7 Flagship Builds', tone: 'crimson' },
+    { id: 'originals', ep: 'EPISODE 04', wm: '06', title: 'ORIGINALS', sub: '6 Flagship Builds', tone: 'crimson' },
     { id: 'about', ep: 'EPISODE 05', wm: '01', title: 'ABOUT ME', sub: 'The Pilot & Focus', tone: 'gold' },
     { id: 'journey', ep: 'EPISODE 06', wm: 'S4', title: 'MY JOURNEY', sub: '5 Seasons Timeline', tone: 'blue' }
   ];
@@ -47,7 +47,7 @@
       kicker: '1ST PRIZE WINNER',
       title: 'INNOVATION IDEATHON',
       org: 'GVPCE(A), VISAKHAPATNAM • JUL 2026',
-      desc: 'Secured 1st Prize organized by Institution\'s Innovation Council (IIC) for Q-PharmX hybrid quantum-classical drug discovery.',
+      desc: 'Won 1st Prize at the Innovation Ideathon organized by Institution\'s Innovation Council (IIC), GVPCE(A).',
       certId: 'gvpce-ideathon'
     },
     {
@@ -81,7 +81,7 @@
   ];
 
   const CERTIFICATIONS = [
-    { id: 'gvpce-ideathon', issuer: 'GVPCE(A) IIC', name: '1st Prize — Innovation Ideathon (Q-PharmX)', date: 'Jul 2026', cat: 'national', credentialId: 'GVPCE-IIC-2026-1ST', pdf: 'assets/certificates/gvpce-ideathon.pdf', details: 'Awarded 1st Prize for innovative technical architecture in Quantum Drug Discovery (Q-PharmX).' },
+    { id: 'gvpce-ideathon', issuer: 'GVPCE(A) IIC', name: '1st Prize — Innovation Ideathon', date: 'Jul 2026', cat: 'national', credentialId: 'GVPCE-IIC-2026-1ST', pdf: 'assets/certificates/gvpce-ideathon.pdf', details: 'Won 1st Prize at Innovation Ideathon organized by Institution\'s Innovation Council (IIC), GVPCE(A), Visakhapatnam.' },
     { id: 'infosys-intern', issuer: 'INFOSYS SPRINGBOARD', name: 'Internship 7.0 (B2) — ClipMind AI Video Summarization', date: 'Jul–Sep 2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-internship.pdf', details: 'Built ClipMind AI for automated video summarization and intelligent key moment detection.' },
     { id: 'gsa-sem1', issuer: 'GOOGLE • COMMUNIQUE', name: 'Google Student Ambassador — Semester 1 Recognition', date: 'Nov 2026', cat: 'national', pdf: 'assets/certificates/gsa-sem1.pdf', details: 'Recognized for outstanding campus developer leadership representing #TeamGemini at GMRIT.' },
     { id: 'nptel-genai', issuer: 'NPTEL • IIT GUWAHATI', name: 'Generative AI for Computer Vision (Elite Silver 81%)', date: 'Jul–Oct 2026', cat: 'ai-quantum', credentialId: 'NPTEL26CS104S1067700751', pdf: 'assets/certificates/nptel-genai-cv.pdf', details: '12-week IIT Guwahati course: 25/25 in online assignments and 81% consolidated across 6,341 candidates.' },
@@ -91,7 +91,7 @@
     { id: 'google-cyber', issuer: 'GOOGLE • COURSERA', name: 'Foundations of Cybersecurity', date: 'Apr 2026', cat: 'security-cloud', credentialId: 'LTBPECPDW8CI', verifyUrl: 'https://coursera.org/verify/LTBPECPDW8CI', pdf: 'assets/certificates/google-cybersecurity.pdf', details: 'Authorized by Google on Coursera covering security frameworks, SIEM, and threat landscapes.' },
     { id: 'aws-cloud', issuer: 'AWS ACADEMY', name: 'Cloud Foundations — Graduate Training Badge', date: 'Oct 2026 • 20 hrs', cat: 'security-cloud', credentialId: 'BJdt7qeP', verifyUrl: 'https://www.credly.com/go/BJdt7qeP', pdf: 'assets/certificates/aws-cloud-foundations.pdf', details: '20-hour AWS Academy Cloud Foundations curriculum covering IAM, compute, storage, and cloud architecture.' },
     { id: 'ibm-cyber', issuer: 'IBM SKILLSBUILD', name: 'Getting Started with Cybersecurity', date: 'Sep 2026', cat: 'security-cloud', credentialId: 'cd0498ba-1425-4282-8885-68e4e97c2816', verifyUrl: 'https://www.credly.com/badges/cd0498ba-1425-4282-8885-68e4e97c2816', pdf: 'assets/certificates/ibm-cybersecurity.pdf', details: 'Verified Credly credential covering defense-in-depth, threat analysis, and incident response.' },
-    { id: 'qubitech-quantum', issuer: 'QUBITECH • WISER • AQV', name: 'Quantum Fundamentals Program (1 Academic Credit)', date: 'Feb 2026', cat: 'ai-quantum', credentialId: '9A909B1C', pdf: 'assets/certificates/qubitech-quantum.pdf', details: 'Foundation supporting Q-PharmX and GreenFleet Quantum route optimization.' },
+    { id: 'qubitech-quantum', issuer: 'QUBITECH • WISER • AQV', name: 'Quantum Fundamentals Program (1 Academic Credit)', date: 'Feb 2026', cat: 'ai-quantum', credentialId: '9A909B1C', pdf: 'assets/certificates/qubitech-quantum.pdf', details: 'Foundation supporting GreenFleet Quantum route optimization and quantum ML work.' },
     { id: 'lt-ethical', issuer: 'L&T EDUTECH', name: 'Ethical Hacking Gateway (6 Courses • 34 Hours)', date: '2025–2026', cat: 'security-cloud', credentialId: 'LTE/EI/1000', pdf: 'assets/certificates/lt-ethical-hacking.pdf', details: 'Hands-on security pathway covering vulnerability assessment and secure coding fundamentals.' },
     { id: 'infosys-cyber', issuer: 'INFOSYS SPRINGBOARD', name: 'Cybersecurity Fundamentals Certification', date: 'Jan 2026', cat: 'security-cloud', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-cybersecurity.pdf', details: 'Cybersecurity certification verified via Infosys Springboard Wingspan.' },
     { id: 'infosys-ai-suite', issuer: 'INFOSYS SPRINGBOARD', name: 'Principles of Generative AI & NLP Suite', date: '2025–2026', cat: 'ai-quantum', verifyUrl: 'https://verify.onwingspan.com', pdf: 'assets/certificates/infosys-genai.pdf', details: 'AI engineering foundation supporting ClipMind AI video summarization.' },
@@ -120,7 +120,7 @@
       meta: 'Python & Java',
       sub: 'Core languages powering projects & problem solving',
       skills: [
-        { mono: 'PY', name: 'Python', primary: true, xref: 'Q-PharmX (1st Prize GVPCE) & GreenFleet Quantum (SIH 2026)' },
+        { mono: 'PY', name: 'Python', primary: true, xref: 'GreenFleet Quantum (SIH 2026) & GVPCE Ideathon 1st Prize' },
         { mono: 'JV', name: 'Java', primary: false, xref: 'OOP, Data Structures & Core Problem Solving' }
       ]
     },
@@ -152,29 +152,13 @@
       sub: 'AI video intelligence & quantum-classical optimization',
       skills: [
         { mono: 'GEN', name: 'Generative AI & NLP', primary: true, xref: 'ClipMind AI (Infosys 7.0) & NPTEL Elite Silver (81%)' },
-        { mono: 'QML', name: 'Quantum ML (NISQ)', primary: false, xref: 'Q-PharmX (1st Prize GVPCE) & GreenFleet Quantum (SIH 2026)' }
+        { mono: 'QML', name: 'Quantum ML (NISQ)', primary: false, xref: 'GreenFleet Quantum (SIH 2026) & GVPCE Ideathon 1st Prize' }
       ]
     }
   ];
 
-  // Exactly the 7 curated projects
+  // Exactly the 6 curated projects
   const ORIGINALS = [
-    {
-      id: 'q-pharmx',
-      cat: 'quantum-research',
-      catLabel: '1ST PRIZE WINNER • QUANTUM & AI',
-      year: '2026',
-      theme: 'gold',
-      wm: 'atom',
-      title: 'Q-PHARMX',
-      summary: 'Hybrid Quantum-Classical Drug Discovery platform (1st Prize, GVPCE Ideathon) pairing classical ML with 20-qubit NISQ simulation.',
-      stack: ['Python', 'Quantum ML (NISQ)'],
-      github: 'https://github.com/krishna21s/quantum_drug_discovery',
-      highlights: [
-        '1st Prize at IIC Innovation Ideathon, GVPCE(A) (July 2026).',
-        'Combines classical screening with 20-qubit Aer simulation.'
-      ]
-    },
     {
       id: 'greenfleet-quantum',
       cat: 'quantum-research',
@@ -185,6 +169,7 @@
       title: 'GREENFLEET QUANTUM',
       summary: 'Maritime decarbonization & quantum route optimization led by Team SeaSync for SIH 2026.',
       stack: ['Python', 'Quantum ML (NISQ)'],
+      image: 'assets/images/greenfleet-preview.webp',
       github: 'https://github.com/thrinadh2005/SIH',
       highlights: [
         'Led Team SeaSync (ID: 178694) under Clean & Green Maritime Tech.',
@@ -201,6 +186,7 @@
       title: 'CLIPMIND AI',
       summary: 'AI-powered video summarization & key moment detection built during Infosys Internship 7.0.',
       stack: ['React', 'Generative AI & NLP'],
+      image: 'assets/images/clipmind-preview.webp',
       live: 'https://clipmind-summarizer.onrender.com',
       github: 'https://github.com/springboardmentor910069x-afk/AI-VIDEO-AUTOMATION-/tree/Intern-ADABALA-VENKATA-THRINADH',
       highlights: [
@@ -254,6 +240,7 @@
       title: 'GMRIT CSE TEACHERS\' DAY',
       summary: 'Guru Utsav 2026 celebration platform honoring 50 CSE faculty with secret ballot voting, QR passes & media gallery.',
       stack: ['React', 'Web Platform'],
+      image: 'assets/images/teachersday-preview.webp',
       live: 'https://gmritcse.onrender.com',
       github: 'https://github.com/thrinadh2005/TeachersDay',
       highlights: [
@@ -271,6 +258,7 @@
       title: 'STEPCONE 2027 PORTAL',
       summary: 'Official website & registration platform for STEPCONE 2027 ("Genesis to Regenesis"), GMRIT\'s 19th edition national technical exhibition.',
       stack: ['React', 'MySQL'],
+      image: 'assets/images/stepcone-preview.webp',
       github: 'https://github.com/syam2121/Stepcone-2027',
       highlights: [
         'Built for GMRIT\'s 19th Edition national technical contest & paper exhibition (Jan 2027).',
@@ -323,7 +311,7 @@
       meta: '2026 • 3 Episodes',
       intro: 'Breakthrough hackathon wins, quantum optimization builds, and campus recognition.',
       episodes: [
-        { code: 'S04 EPISODE 01', wm: 'E01', tone: 'gold', title: '1ST PRIZE — Q-PHARMX', year: 'Jul 2026', desc: 'Won 1st Prize at GVPCE(A) Innovation Ideathon with 20-qubit hybrid drug discovery.', tags: ['1st Prize', 'Quantum ML'], action: { type: 'project', id: 'q-pharmx' } },
+        { code: 'S04 EPISODE 01', wm: 'E01', tone: 'gold', title: '1ST PRIZE — INNOVATION IDEATHON', year: 'Jul 2026', desc: 'Won 1st Prize at the GVPCE(A) Innovation Ideathon organized by Institution’s Innovation Council (IIC).', tags: ['1st Prize', 'GVPCE(A) IIC'], action: { type: 'cert', id: 'gvpce-ideathon' } },
         { code: 'S04 EPISODE 02', wm: 'E02', tone: 'blue', title: 'GREENFLEET QUANTUM', year: '2026', desc: 'Led Team SeaSync in SIH 2026 for quantum maritime route optimization.', tags: ['SIH 2026', 'Quantum'], action: { type: 'project', id: 'greenfleet-quantum' } },
         { code: 'S04 EPISODE 03', wm: 'E03', tone: 'crimson', title: 'GOOGLE AMBASSADOR', year: 'Nov 2026', desc: 'Awarded Semester 1 Certificate of Recognition alongside ISRO & ET AI hackathons.', tags: ['Team Gemini', 'ISRO / ET AI'], action: { type: 'cert', id: 'gsa-sem1' } }
       ]
@@ -344,7 +332,7 @@
 
   // Clean Top 8 Picks (verified projects, awards & credentials)
   const TOP_PICKS = [
-    { rank: 1, kicker: '1ST PRIZE • GVPCE(A)', title: 'Q-PHARMX QUANTUM', note: 'Hybrid 20-qubit drug discovery winner at IIC Ideathon', tone: 'gold', action: { type: 'project', id: 'q-pharmx' } },
+    { rank: 1, kicker: '1ST PRIZE • GVPCE(A)', title: 'INNOVATION IDEATHON WIN', note: '1st Prize Winner at IIC Innovation Ideathon, Visakhapatnam', tone: 'gold', action: { type: 'cert', id: 'gvpce-ideathon' } },
     { rank: 2, kicker: 'INFOSYS INTERN 7.0', title: 'CLIPMIND AI', note: 'AI video summarization & key moment intelligence', tone: 'crimson', action: { type: 'project', id: 'clipmind-ai' } },
     { rank: 3, kicker: 'SIH 2026 • TEAM LEAD', title: 'GREENFLEET QUANTUM', note: 'Maritime decarbonization & quantum route solver', tone: 'emerald', action: { type: 'project', id: 'greenfleet-quantum' } },
     { rank: 4, kicker: '2,721+ ORGANIC USERS', title: 'GMRIT MARKS PORTAL', note: 'AR23 & GMRITDU-26 predictor at gmritmarks.vercel.app', tone: 'blue', action: { type: 'project', id: 'marks-calculator' } },
@@ -366,6 +354,8 @@
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('motion-ready');
 
   function showToast(msg) {
     const el = $('#series-toast');
@@ -433,7 +423,6 @@
     const enterBtn = $('#intro-enter-btn');
 
     const hasDeepHash = Boolean(window.location.hash && window.location.hash !== '#hero');
-    const prefersReduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const RING_LEN = 326.73;
 
     let ringRaf = null;
@@ -477,7 +466,7 @@
         intro.classList.remove('is-leaving', 'is-showcase');
         ringWrap?.classList.remove('is-burst');
         showcase?.classList.remove('is-active');
-      }, 560);
+      }, prefersReducedMotion() ? 0 : 560);
     }
 
     function enterShowcaseStage(isReplay) {
@@ -500,7 +489,7 @@
       ringWrap?.classList.remove('is-burst');
       showcase?.classList.remove('is-active');
 
-      if (prefersReduced) {
+      if (prefersReducedMotion()) {
         if (ringCount) ringCount.textContent = '100';
         if (ringArc) ringArc.style.strokeDashoffset = '0';
         enterShowcaseStage(true);
@@ -538,7 +527,7 @@
     }
 
     stageEl?.addEventListener('pointermove', (e) => {
-      if (!bgWordWrap) return;
+      if (!bgWordWrap || prefersReducedMotion() || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
       const dx = ((e.clientX - window.innerWidth * 0.5) / window.innerWidth) * -14;
       const dy = ((e.clientY - window.innerHeight * 0.5) / window.innerHeight) * -8;
       bgWordWrap.style.transform = `translate3d(${dx.toFixed(1)}px, calc(-50% + ${dy.toFixed(1)}px), 0)`;
@@ -574,7 +563,7 @@
             gate.hidden = true;
             gate.classList.remove('is-leaving');
             triggerHeroEntrance();
-          }, 420);
+          }, prefersReducedMotion() ? 0 : 420);
         }
         applyProfile(key, true);
       });
@@ -591,7 +580,7 @@
         gate.hidden = true;
         gate.classList.remove('is-leaving');
         triggerHeroEntrance();
-      }, 280);
+      }, prefersReducedMotion() ? 0 : 280);
     }
 
     $('#gate-close-btn')?.addEventListener('click', closeGate);
@@ -658,10 +647,10 @@
       },
       {
         id: 'originals',
-        title: '7 CURATED ORIGINALS',
-        copy: '7 flagship builds: Q-PharmX, GreenFleet Quantum, ClipMind AI, Lalitamba Nursery POS, GMRIT Marks PWA, Teachers’ Day & STEPCONE 2027.',
-        voice: 'Here are all 7 Curated Originals: Q-PharmX drug discovery, GreenFleet Quantum maritime routing, ClipMind AI video summarization, Sri Lalitamba Nursery POS, the 2,721-user GMRIT Marks PWA, GMRIT CSE Teachers’ Day Platform, and STEPCONE 2027 Portal.',
-        ms: 6800
+        title: '6 CURATED ORIGINALS',
+        copy: '6 flagship builds: GreenFleet Quantum, ClipMind AI, Lalitamba Nursery POS, GMRIT Marks PWA, Teachers’ Day & STEPCONE 2027.',
+        voice: 'Here are all 6 Curated Originals: GreenFleet Quantum maritime routing, ClipMind AI video summarization, Sri Lalitamba Nursery POS, the 2,721-user GMRIT Marks PWA, GMRIT CSE Teachers’ Day Platform, and STEPCONE 2027 Portal.',
+        ms: 6600
       },
       {
         id: 'journey',
@@ -853,17 +842,24 @@
   function navigateWithTransition(targetId) {
     const target = targetId ? $(`#${targetId}`) : null;
     if (!target) return;
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const reduceMotion = prefersReducedMotion();
+    target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+
+    const reveals = $$('[data-reveal]', target);
+    if (reduceMotion) {
+      reveals.forEach(el => el.classList.add('is-visible'));
+      return;
+    }
 
     target.classList.remove('section-focus-enter');
     void target.offsetWidth;
     target.classList.add('section-focus-enter');
 
-    const reveals = $$('[data-reveal]', target);
     reveals.forEach((el, idx) => {
       el.classList.remove('is-visible');
-      setTimeout(() => el.classList.add('is-visible'), 60 + idx * 55);
+      el.style.setProperty('--reveal-delay', `${Math.min(idx, 3) * 65}ms`);
     });
+    requestAnimationFrame(() => reveals.forEach(el => el.classList.add('is-visible')));
   }
 
   // ---------------- MOBILE DRAWER ----------------
@@ -1064,12 +1060,17 @@
     rail.classList.toggle('grid-mode', state.originalsGrid);
 
     rail.innerHTML = list.map((p, idx) => `
-      <article class="original-card spotlight-card tilt-card animate-swap" style="animation-delay:${idx * 55}ms" data-theme="${p.theme}">
+      <article class="original-card spotlight-card tilt-card animate-swap" style="animation-delay:${idx * 65}ms" data-theme="${p.theme}">
         ${svgIcon(p.wm)}
         <div class="original-top">
           <span class="orig-badge"><span class="t-badge sm">AT</span> FEATURED</span>
           <span class="orig-year">${p.year}</span>
         </div>
+        ${p.image ? `
+        <div class="original-thumb" data-open-proj="${p.id}" role="button" tabindex="0" aria-label="Inspect ${p.title} UI preview">
+          <img src="${p.image}" alt="${p.title} preview" loading="lazy">
+          <span class="orig-thumb-badge">Inspect Build &#8599;</span>
+        </div>` : ''}
         <span class="orig-cat">${p.catLabel}</span>
         <h3 class="orig-title">${p.title}</h3>
         <p class="orig-desc">${p.summary}</p>
@@ -1086,6 +1087,14 @@
 
     $$('[data-open-proj]', rail).forEach(btn => {
       btn.addEventListener('click', () => openProjectModal(btn.dataset.openProj));
+      if (btn.classList.contains('original-thumb')) {
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openProjectModal(btn.dataset.openProj);
+          }
+        });
+      }
     });
 
     attachSpotlightEffects(rail);
@@ -1260,6 +1269,7 @@
 
   // ---------------- 21st.dev SPOTLIGHT & 3D TILT FX ----------------
   function attachSpotlightEffects(root = document) {
+    if (prefersReducedMotion() || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     $$('.spotlight-card', root).forEach(card => {
       card.addEventListener('pointermove', (e) => {
         const rect = card.getBoundingClientRect();
@@ -1270,7 +1280,7 @@
   }
 
   function attachTiltEffects(root = document) {
-    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (prefersReducedMotion() || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     $$('.tilt-card', root).forEach(card => {
       card.addEventListener('pointermove', (e) => {
         const r = card.getBoundingClientRect();
@@ -1700,40 +1710,45 @@
   function initScrollTracking() {
     const progressBar = $('#top-progress-bar');
 
-    const sectionObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        entry.target.classList.toggle('section-in-view', entry.isIntersecting);
-        if (!entry.isIntersecting) return;
-        const id = entry.target.dataset.sectionId;
-        if (!id) return;
+    if ('IntersectionObserver' in window) {
+      const sectionObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          entry.target.classList.toggle('section-in-view', entry.isIntersecting);
+          if (!entry.isIntersecting) return;
+          const id = entry.target.dataset.sectionId;
+          if (!id) return;
 
-        state.watched.add(id);
-        sessionStorage.setItem('watched_eps', JSON.stringify(Array.from(state.watched)));
-        const cardBar = $(`.continue-card[data-ep-id="${id}"] .continue-bar > span`);
-        if (cardBar) cardBar.style.width = '100%';
+          state.watched.add(id);
+          sessionStorage.setItem('watched_eps', JSON.stringify(Array.from(state.watched)));
+          const cardBar = $(`.continue-card[data-ep-id="${id}"] .continue-bar > span`);
+          if (cardBar) cardBar.style.width = '100%';
 
-        $$('[data-nav-target]').forEach(a => {
-          a.classList.toggle('active', a.dataset.navTarget === id);
+          $$('[data-nav-target]').forEach(a => {
+            a.classList.toggle('active', a.dataset.navTarget === id);
+          });
         });
-      });
-    }, { rootMargin: '-24% 0px -36% 0px', threshold: 0 });
+      }, { rootMargin: '-24% 0px -36% 0px', threshold: 0 });
 
-    $$('section[data-section-id]').forEach(sec => sectionObs.observe(sec));
+      $$('section[data-section-id]').forEach(sec => sectionObs.observe(sec));
 
-    // 21st.dev BlurFade Reveal Observer
-    const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
+      const revealObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
           entry.target.classList.add('is-visible');
           revealObs.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+        });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
 
-    $$('[data-reveal]').forEach((el, i) => {
-      el.style.transitionDelay = `${Math.min(i % 3, 2) * 70}ms`;
-      revealObs.observe(el);
-    });
+      $$('[data-reveal]').forEach((el, i) => {
+        el.style.setProperty('--reveal-delay', `${Math.min(i % 3, 2) * 65}ms`);
+        if (prefersReducedMotion()) el.classList.add('is-visible');
+        else revealObs.observe(el);
+      });
+    } else {
+      // Never leave meaningful page content hidden when observers are unavailable.
+      $$('[data-reveal]').forEach(el => el.classList.add('is-visible'));
+      $$('section[data-section-id]').forEach(sec => sec.classList.add('section-in-view'));
+    }
 
     window.addEventListener('scroll', () => {
       if (!progressBar) return;
@@ -1904,7 +1919,7 @@
       }
       if (c.includes('explain projects') || c.includes('originals') || c.includes('show projects')) {
         navigateWithTransition('originals');
-        speakText('Thrinadh has 7 featured Originals: Q-PharmX quantum drug discovery, GreenFleet Quantum, ClipMind AI, Sri Lalitamba Nursery POS, GMRIT Academic Portal serving 2,721 users, GMRIT CSE Teachers Day Platform, and STEPCONE 2027 Portal.');
+        speakText('Thrinadh has 6 featured Originals: GreenFleet Quantum, ClipMind AI, Sri Lalitamba Nursery POS, GMRIT Academic Portal serving 2,721 users, GMRIT CSE Teachers Day Platform, and STEPCONE 2027 Portal.');
         return;
       }
       if (c.includes('explain skills') || c.includes('skills')) {
@@ -1956,7 +1971,7 @@
       if (c.includes('filter all')) {
         $$('#project-filters .pill-btn').find(b => b.dataset.projCat === 'all')?.click();
         navigateWithTransition('originals');
-        speakText('Showing all 7 Originals.');
+        speakText('Showing all 6 Originals.');
         return;
       }
       if (c.includes('open github')) {
