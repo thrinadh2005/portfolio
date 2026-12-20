@@ -28,60 +28,6 @@
 </head>
 
 <body>
-  <!-- Bespoke Architectural Blueprint, Isometric Elevation & Telemetry Backdrop -->
-  <div class="arch-canvas-bg" aria-hidden="true">
-    <svg class="arch-svg" width="100%" height="100%" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <pattern id="arch-subgrid" width="24" height="24" patternUnits="userSpaceOnUse">
-          <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-width="0.35" stroke-opacity="0.14" />
-        </pattern>
-        <pattern id="arch-grid" width="96" height="96" patternUnits="userSpaceOnUse">
-          <rect width="96" height="96" fill="url(#arch-subgrid)" />
-          <path d="M 96 0 L 0 0 0 96" fill="none" stroke="var(--accent)" stroke-width="0.65" stroke-opacity="0.22" />
-          <path d="M 44 48 H 52 M 48 44 V 52" fill="none" stroke="var(--accent)" stroke-width="1" stroke-opacity="0.55" />
-          <circle cx="96" cy="96" r="1.8" fill="none" stroke="var(--secondary)" stroke-width="0.8" stroke-opacity="0.45" />
-        </pattern>
-      </defs>
-      <rect width="1440" height="900" fill="url(#arch-grid)" />
-
-      <!-- Perspective Vanishing Rays & Structural Frame Rails -->
-      <g stroke="currentColor" stroke-width="0.6" stroke-opacity="0.16" fill="none">
-        <line x1="6%" y1="0" x2="6%" y2="900" />
-        <line x1="94%" y1="0" x2="94%" y2="900" />
-        <line x1="0" y1="16%" x2="1440" y2="16%" stroke-dasharray="6 10" />
-        <line x1="0" y1="84%" x2="1440" y2="84%" stroke-dasharray="6 10" />
-        <line x1="1120" y1="300" x2="0" y2="60" stroke-opacity="0.1" />
-        <line x1="1120" y1="300" x2="1440" y2="40" stroke-opacity="0.1" />
-        <line x1="1120" y1="300" x2="0" y2="860" stroke-opacity="0.1" />
-        <line x1="1120" y1="300" x2="1440" y2="880" stroke-opacity="0.1" />
-      </g>
-
-      <!-- Golden-Ratio Compass Protractor & Architectural Elevation Arcs -->
-      <g stroke="var(--accent)" fill="none">
-        <circle cx="1120" cy="300" r="340" stroke-width="0.7" stroke-dasharray="3 9" stroke-opacity="0.32" />
-        <circle cx="1120" cy="300" r="260" stroke-width="0.9" stroke-opacity="0.28" />
-        <circle cx="1120" cy="300" r="185" stroke="var(--secondary)" stroke-width="0.6" stroke-dasharray="10 6" stroke-opacity="0.28" />
-        <path d="M 80 900 A 440 440 0 0 1 520 460" stroke-width="0.8" stroke-opacity="0.24" />
-        <path d="M 160 900 A 360 360 0 0 1 520 540" stroke-width="0.55" stroke-dasharray="4 8" stroke-opacity="0.22" />
-      </g>
-
-      <!-- Isometric Architectural Pavilion & Stepped Blueprint Planes -->
-      <g stroke="var(--accent)" stroke-width="0.85" stroke-opacity="0.28" fill="none">
-        <!-- Upper-Right Isometric Monolith Structure -->
-        <polygon points="1120,130 1245,202 1245,358 1120,430 995,358 995,202" />
-        <polyline points="995,202 1120,274 1245,202" />
-        <line x1="1120" y1="274" x2="1120" y2="430" />
-        <polygon points="1120,175 1205,224 1205,332 1120,382 1035,332 1035,224" stroke="var(--secondary)" stroke-opacity="0.24" stroke-dasharray="4 5" />
-        <!-- Security Schematic Corner Reticles -->
-        <path d="M 94 74 H 126 M 94 74 V 106" stroke-opacity="0.45" />
-        <path d="M 1346 826 H 1314 M 1346 826 V 794" stroke-opacity="0.45" />
-        <circle cx="1120" cy="130" r="3" fill="var(--bg)" stroke-opacity="0.7" />
-        <circle cx="1245" cy="202" r="3" fill="var(--bg)" stroke-opacity="0.7" />
-        <circle cx="995" cy="358" r="3" fill="var(--bg)" stroke-opacity="0.7" />
-      </g>
-    </svg>
-  </div>
-
   <a href="#main-content" class="skip-link">Skip to portfolio</a>
 
   <!-- Top Reading Progress -->
@@ -132,7 +78,6 @@
 
   <!-- 2. Portfolio Viewer Profile Selector (Accessed via Navbar Switcher) -->
   <div id="profile-gate" class="profile-gate" role="dialog" aria-label="Choose viewer profile" aria-modal="true" hidden>
-    <div class="gate-blueprint-bg" aria-hidden="true"></div>
     <button id="gate-close-btn" class="gate-close-btn" type="button" aria-label="Close viewer profile selector">&times;</button>
 
     <div class="gate-inner">
@@ -291,8 +236,6 @@
 
     <!-- Hero Billboard -->
     <section id="hero" class="hero-section" data-section-id="hero">
-      <div class="hero-dot-grid" aria-hidden="true"></div>
-      <div class="hero-backdrop" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-left" data-reveal="left">
           <div class="hero-series-tag">
@@ -301,7 +244,7 @@
           </div>
 
           <h1 class="hero-title">THRINADH</h1>
-          <p class="hero-subtitle">SECURITY &amp; SYSTEMS EDITION</p>
+          <p class="hero-subtitle text-shimmer">SECURITY &amp; SYSTEMS EDITION</p>
 
           <div class="hero-meta-row">
             <span class="meta-rating">CYBER &bull; AI</span>
@@ -322,13 +265,13 @@
           </p>
 
           <div class="hero-cta-row">
-            <button id="hero-play-btn" class="btn-cinema shimmer-btn" type="button">
+            <button id="hero-play-btn" class="btn-cinema shimmer-btn magnetic-btn" type="button">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M8 5v14l11-7z" />
               </svg>
               Play Intro
             </button>
-            <button class="btn-glass" type="button" data-open-resume>
+            <button class="btn-glass magnetic-btn" type="button" data-open-resume>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                 <path d="M14 2v6h6" />
@@ -337,7 +280,7 @@
               </svg>
               View Resume
             </button>
-            <a href="#full-story" class="btn-circle" aria-label="Jump to The Full Story" title="The Full Story">
+            <a href="#full-story" class="btn-circle magnetic-btn" aria-label="Jump to The Full Story" title="The Full Story">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <circle cx="12" cy="12" r="10" />
                 <path d="M12 16v-4" />
@@ -366,6 +309,51 @@
         </div>
       </div>
 
+      <!-- Known Technologies Seamless Marquee -->
+      <div class="hero-marquee-wrap" aria-label="Core technologies">
+        <span class="hero-marquee-label">CORE TECHNOLOGIES</span>
+        <div class="hero-marquee-viewport">
+          <div class="hero-marquee-track" id="hero-tech-marquee">
+            <div class="marquee-group">
+              <span class="mq-cat">SECURITY</span>
+              <span class="mq-item">Cybersecurity Fundamentals</span>
+              <span class="mq-item">Ethical Hacking</span>
+              <span class="mq-cat">LANGUAGES</span>
+              <span class="mq-item">Python</span>
+              <span class="mq-item">Java</span>
+              <span class="mq-cat">WEB &amp; PWAS</span>
+              <span class="mq-item">React</span>
+              <span class="mq-item">Serverless PWAs</span>
+              <span class="mq-cat">DATA &amp; CLOUD</span>
+              <span class="mq-item">MongoDB</span>
+              <span class="mq-item">MySQL</span>
+              <span class="mq-item">AWS Cloud Foundations</span>
+              <span class="mq-cat">AI &amp; QUANTUM</span>
+              <span class="mq-item">Generative AI &amp; NLP</span>
+              <span class="mq-item">Quantum ML (NISQ)</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="mq-cat">SECURITY</span>
+              <span class="mq-item">Cybersecurity Fundamentals</span>
+              <span class="mq-item">Ethical Hacking</span>
+              <span class="mq-cat">LANGUAGES</span>
+              <span class="mq-item">Python</span>
+              <span class="mq-item">Java</span>
+              <span class="mq-cat">WEB &amp; PWAS</span>
+              <span class="mq-item">React</span>
+              <span class="mq-item">Serverless PWAs</span>
+              <span class="mq-cat">DATA &amp; CLOUD</span>
+              <span class="mq-item">MongoDB</span>
+              <span class="mq-item">MySQL</span>
+              <span class="mq-item">AWS Cloud Foundations</span>
+              <span class="mq-cat">AI &amp; QUANTUM</span>
+              <span class="mq-item">Generative AI &amp; NLP</span>
+              <span class="mq-item">Quantum ML (NISQ)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Continue Exploring Episode Rail -->
       <div class="container continue-wrap">
         <div class="rail-header">
@@ -388,6 +376,10 @@
       <!-- EPISODE 01: THE FULL STORY (Screenplay Resume) -->
       <section id="full-story" class="series-section" data-section-id="full-story" data-label="Resume">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 01 / 08 ]</span>
+            <span class="sec-idx-name">THE FULL STORY</span>
+          </div>
           <div class="section-head" data-reveal="left">
             <span class="eyebrow-crimson">&mdash; THE SCREENPLAY</span>
             <h2 class="display-heading">THE FULL STORY</h2>
@@ -533,15 +525,15 @@
 
               <div class="sidebar-metrics">
                 <div>
-                  <strong>9.37</strong>
+                  <strong data-ticker="9.37" data-decimals="2">9.37</strong>
                   <span>CGPA</span>
                 </div>
                 <div>
-                  <strong>6</strong>
+                  <strong data-ticker="6" data-decimals="0">6</strong>
                   <span>ORIGINALS</span>
                 </div>
                 <div>
-                  <strong>20+</strong>
+                  <strong data-ticker="20" data-decimals="0" data-suffix="+">20+</strong>
                   <span>CERTS</span>
                 </div>
               </div>
@@ -564,6 +556,10 @@
       <!-- EPISODE 02: TOP MOMENTS & CREDENTIALS -->
       <section id="moments" class="series-section" data-section-id="moments" data-label="Moments">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 02 / 08 ]</span>
+            <span class="sec-idx-name">TOP MOMENTS &amp; CREDENTIALS</span>
+          </div>
           <div class="section-head-split" data-reveal="left">
             <div>
               <span class="eyebrow-crimson">&mdash; AWARDS SEASON</span>
@@ -609,8 +605,13 @@
       </section>
 
       <!-- EPISODE 03: MY SKILL UNIVERSE -->
-      <section id="skills" class="series-section" data-section-id="skills" data-label="Skills">
-        <div class="container">
+      <section id="skills" class="series-section skills-mesh-section" data-section-id="skills" data-label="Skills">
+        <canvas id="skills-mesh-canvas" class="skills-mesh-canvas" aria-hidden="true"></canvas>
+        <div class="container skills-mesh-content">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 03 / 08 ]</span>
+            <span class="sec-idx-name">MY SKILL UNIVERSE</span>
+          </div>
           <div class="section-head-split" data-reveal="left">
             <div>
               <span class="eyebrow-crimson">&mdash; GENRES</span>
@@ -641,6 +642,10 @@
       <!-- EPISODE 04: ORIGINALS (Projects Showcase) -->
       <section id="originals" class="series-section" data-section-id="originals" data-label="Originals">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 04 / 08 ]</span>
+            <span class="sec-idx-name">SELECTED ORIGINALS</span>
+          </div>
           <div class="section-head-split" data-reveal="left">
             <div>
               <span class="eyebrow-crimson">&mdash; FEATURED BUILDS</span>
@@ -658,14 +663,17 @@
             </div>
           </div>
 
-          <div class="carousel-shell" id="originals-carousel-wrap" data-reveal="right">
+          <!-- Wide-Stage Interactive Spotlight Showcase (syam.xo.je inspired) -->
+          <div id="originals-spotlight" class="originals-spotlight" data-reveal="scale"></div>
+
+          <div class="carousel-shell" id="originals-carousel-wrap" data-reveal="right" hidden>
             <button class="rail-arrow prev" type="button" data-rail-prev="originals-rail"
               aria-label="Scroll left">&#8249;</button>
             <div class="h-rail originals-rail" id="originals-rail"></div>
             <button class="rail-arrow next" type="button" data-rail-next="originals-rail"
               aria-label="Scroll right">&#8250;</button>
           </div>
-          <div class="rail-scrub-track" aria-hidden="true">
+          <div class="rail-scrub-track" id="originals-scrub-track" aria-hidden="true" hidden>
             <div id="originals-scrub" class="rail-scrub-fill"></div>
           </div>
         </div>
@@ -674,25 +682,44 @@
       <!-- EPISODE 05: ABOUT ME (The Pilot) -->
       <section id="about" class="series-section" data-section-id="about" data-label="About">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 05 / 08 ]</span>
+            <span class="sec-idx-name">ABOUT ME</span>
+          </div>
           <div class="section-head" data-reveal="left">
             <span class="eyebrow-crimson">&mdash; THE PILOT</span>
             <h2 class="display-heading">ABOUT ME</h2>
           </div>
 
           <div class="pilot-grid" data-reveal="scale">
-            <div class="pilot-poster spotlight-card">
-              <img src="assets/images/portrait-cutout.webp" alt="Adabala Venkata Thrinadh" class="pilot-cutout-img">
+            <div class="pilot-poster spotlight-card" id="pilot-gallery">
+              <div class="pilot-frame-bar" role="tablist" aria-label="Portrait reel frames">
+                <button type="button" class="pilot-frame-dot active" data-frame="0" aria-selected="true">Studio</button>
+                <button type="button" class="pilot-frame-dot" data-frame="1" aria-selected="false">Executive</button>
+                <button type="button" class="pilot-frame-dot" data-frame="2" aria-selected="false">Evening</button>
+                <button type="button" class="pilot-frame-dot" data-frame="3" aria-selected="false">Candid</button>
+              </div>
+              <div class="pilot-stage-stack" id="pilot-photo-trigger" role="button" tabindex="0" aria-label="Click to inspect full portrait">
+                <img src="assets/images/portrait-cutout.webp" alt="Adabala Venkata Thrinadh — Studio Cutout"
+                  class="pilot-cutout-img pilot-slide is-active" data-frame-idx="0">
+                <img src="assets/images/mypic.webp" alt="Adabala Venkata Thrinadh — Executive Blazer Portrait"
+                  class="pilot-cutout-img pilot-cover-img pilot-slide" data-frame-idx="1" decoding="async">
+                <img src="assets/images/portrait-evening.webp" alt="Adabala Venkata Thrinadh — Evening Portrait"
+                  class="pilot-cutout-img pilot-cover-img pilot-evening-img pilot-slide" data-frame-idx="2" decoding="async">
+                <img src="assets/images/portrait-candid.webp" alt="Adabala Venkata Thrinadh — Candid Close-Up"
+                  class="pilot-cutout-img pilot-cover-img pilot-candid-img pilot-slide" data-frame-idx="3" decoding="async">
+              </div>
               <div class="pilot-poster-overlay">
                 <div>
                   <span class="eyebrow-crimson">STARRING</span>
                   <h3>ADABALA VENKATA THRINADH</h3>
                 </div>
-                <span class="episode-code">S01&bull;E01</span>
+                <span class="episode-code" id="pilot-frame-code">S01&bull;E01</span>
               </div>
             </div>
 
             <div class="pilot-story">
-              <blockquote class="pilot-quote">
+              <blockquote class="pilot-quote" data-word-reveal>
                 &ldquo;III Year B.Tech CSE student (9.37 CGPA) focused on Cybersecurity, building AI, Quantum ML &amp;
                 live web applications.&rdquo;
               </blockquote>
@@ -732,12 +759,35 @@
               </div>
             </div>
           </div>
+
+          <!-- Scroll-Active Engineering Principles Strip (3 Focus Bands) -->
+          <div class="principles-bands" id="principles-bands" data-reveal>
+            <div class="principle-band is-active" data-band="0">
+              <span class="p-band-num">01</span>
+              <strong class="p-band-title">Security First</strong>
+              <p class="p-band-copy">Design every architecture around least-privilege access, clear trust boundaries, and verified defense fundamentals.</p>
+            </div>
+            <div class="principle-band" data-band="1">
+              <span class="p-band-num">02</span>
+              <strong class="p-band-title">Clean Architecture</strong>
+              <p class="p-band-copy">Ship modular React, Python, and serverless systems that stay fast, readable, and easy to scale.</p>
+            </div>
+            <div class="principle-band" data-band="2">
+              <span class="p-band-num">03</span>
+              <strong class="p-band-title">Real-World Impact</strong>
+              <p class="p-band-copy">Build software people genuinely use &mdash; from 2,721+ student PWA users to live business operations.</p>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- EPISODE 06: MY JOURNEY (5 Seasons) -->
       <section id="journey" class="series-section" data-section-id="journey" data-label="Journey">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 06 / 08 ]</span>
+            <span class="sec-idx-name">MY JOURNEY</span>
+          </div>
           <div class="section-head-split" data-reveal="left">
             <div>
               <span class="eyebrow-crimson">&mdash; 5 SEASONS</span>
@@ -764,6 +814,10 @@
       <!-- EPISODE 07: TOP PICKS (Top 8 Ranked Rail) -->
       <section id="top-picks" class="series-section" data-section-id="top-picks" data-label="Top Picks">
         <div class="container">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 07 / 08 ]</span>
+            <span class="sec-idx-name">THRINADH'S TOP PICKS</span>
+          </div>
           <div class="section-head" data-reveal="left">
             <span class="eyebrow-crimson">&mdash; TOP PICKS &bull; FROM THE RESUME</span>
             <h2 class="display-heading">THRINADH'S TOP PICKS</h2>
@@ -779,10 +833,14 @@
         </div>
       </section>
 
-      <!-- BONUS EPISODE & FINALE: CYBER MATRIX + TO BE CONTINUED ON SAME PAGE -->
+      <!-- BONUS EPISODE & FINALE: CYBER MATRIX + ARCHITECTURAL SPLIT FOOTER -->
       <section id="cyber-matrix" class="series-section interactive-finale-page" data-section-id="cyber-matrix"
         data-label="Interactive">
         <div class="container interactive-finale-stack">
+          <div class="section-idx-bar" aria-hidden="true">
+            <span class="sec-idx-num">[ 08 / 08 ]</span>
+            <span class="sec-idx-name">INTERACTIVE &amp; CONNECT</span>
+          </div>
           <div class="special-card border-beam" data-reveal="scale">
             <div class="special-info">
               <span class="eyebrow-crimson">&mdash; INTERACTIVE SPECIAL</span>
@@ -823,43 +881,50 @@
           </div>
 
           <footer id="finale" class="finale-in-page" data-reveal>
-            <div class="finale-glow" aria-hidden="true"></div>
             <div class="finale-inner">
-              <span class="eyebrow-crimson">THE NEXT EPISODE</span>
-              <h2 class="finale-title">TO BE CONTINUED...</h2>
-              <p class="finale-name">ADABALA VENKATA THRINADH</p>
-              <p class="finale-role">CYBERSECURITY ENTHUSIAST &bull; FULL-STACK &amp; AI &bull; QUANTUM</p>
-
-              <div class="finale-ctas">
-                <button class="btn-crimson-glow shimmer-btn" type="button" data-open-contact>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                  LET'S BUILD
+              <!-- 50/50 High-Contrast Split CTA Bar -->
+              <div class="split-cta-grid">
+                <a class="split-cta-cell split-cta-left" href="assets/docs/Adabala%20Venkata%20Thrinadh_Resume.pdf"
+                  download="Adabala_Venkata_Thrinadh_Resume.pdf">
+                  <span class="split-cta-kicker">CURRICULUM VITAE &bull; A4 PDF</span>
+                  <span class="split-cta-label">DOWNLOAD RESUME <span class="split-arrow">&#8595;</span></span>
+                </a>
+                <button class="split-cta-cell split-cta-right" type="button" data-open-contact>
+                  <span class="split-cta-kicker">OPEN FOR SECURITY, AI &amp; FULL-STACK</span>
+                  <span class="split-cta-label">LET'S BUILD <span class="split-arrow">&#8599;&#8599;&#8599;</span></span>
                 </button>
-                <a class="btn-pill-ghost" href="https://www.linkedin.com/in/venkatathrinadh" target="_blank"
-                  rel="noopener noreferrer">LINKEDIN &#8599;</a>
-                <a class="btn-pill-ghost" href="https://github.com/thrinadh2005" target="_blank"
-                  rel="noopener noreferrer">GITHUB &#8599;</a>
-                <a class="btn-pill-ghost" href="mailto:thrinadh2005@gmail.com">EMAIL &#8599;</a>
               </div>
 
-              <div class="finale-replay">
-                <button id="watch-again-btn" type="button">&#8634; WATCH AGAIN</button>
-                <button id="replay-intro-btn" type="button">&#9654; REPLAY OPENING</button>
+              <!-- Rising Architectural Full-Width Wordmark -->
+              <div class="finale-wordmark" id="finale-wordmark" aria-label="THRINADH">
+                <span>T</span><span>H</span><span>R</span><span>I</span><span>N</span><span>A</span><span>D</span><span>H</span>
+              </div>
+
+              <div class="finale-meta-strip">
+                <div class="finale-socials">
+                  <a class="btn-pill-ghost" href="https://www.linkedin.com/in/venkatathrinadh" target="_blank"
+                    rel="noopener noreferrer">LINKEDIN &#8599;</a>
+                  <a class="btn-pill-ghost" href="https://github.com/thrinadh2005" target="_blank"
+                    rel="noopener noreferrer">GITHUB &#8599;</a>
+                  <a class="btn-pill-ghost" href="mailto:thrinadh2005@gmail.com">EMAIL &#8599;</a>
+                </div>
+                <div class="finale-replay">
+                  <button id="watch-again-btn" type="button">&#8634; WATCH AGAIN</button>
+                  <button id="replay-intro-btn" type="button">&#9654; REPLAY OPENING</button>
+                </div>
               </div>
 
               <div class="finale-colophon">
                 <div class="colophon-brand">
                   <span class="t-badge sm">AT</span>
-                  <span class="series-word">THRINADH</span>
+                  <span class="series-word">ADABALA VENKATA THRINADH</span>
                 </div>
                 <div class="footer-visitors">
                   <span class="live-dot" aria-hidden="true"></span>
                   <span>Portfolio Visits: <strong id="footer-visitor-count">1</strong></span>
                 </div>
-                <p>&copy; <span id="year">2026</span> Adabala Venkata Thrinadh &bull; Cybersecurity, AI &amp; Full-Stack
-                  Portfolio</p>
+                <p>&copy; <span id="year">2026</span> Cybersecurity, AI &amp; Full-Stack Portfolio</p>
+                <button id="back-to-top-btn" class="back-to-top-btn" type="button">BACK TO TOP &#8593;</button>
               </div>
             </div>
           </footer>
