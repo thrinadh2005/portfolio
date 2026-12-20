@@ -83,6 +83,10 @@ html.daylight {
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
@@ -1274,7 +1278,7 @@ html.daylight .avatar-sage {
 }
 
 .nav-shell {
-  width: min(100% - 32px, var(--container-w));
+  width: min(100% - 28px, var(--container-w));
   height: 100%;
   margin-inline: auto;
   display: flex;
@@ -1285,13 +1289,14 @@ html.daylight .avatar-sage {
 
 @media (min-width: 768px) {
   .nav-shell {
-    width: min(100% - 64px, var(--container-w));
+    width: min(100% - 48px, var(--container-w));
   }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1360px) {
   .nav-shell {
     width: min(100% - 96px, var(--container-w));
+    gap: 16px;
   }
 }
 
@@ -1305,10 +1310,13 @@ html.daylight .avatar-sage {
 .nav-links {
   display: none;
   align-items: center;
-  gap: clamp(10px, 1.15vw, 20px);
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: clamp(10px, 1.25vw, 22px);
 }
 
-@media (min-width: 1060px) {
+@media (min-width: 1120px) {
   .nav-links {
     display: flex;
   }
@@ -1316,7 +1324,7 @@ html.daylight .avatar-sage {
 
 .nav-link {
   position: relative;
-  font-size: clamp(0.75rem, 0.85vw, 0.82rem);
+  font-size: clamp(0.76rem, 0.86vw, 0.84rem);
   font-weight: 600;
   color: var(--muted);
   padding: 6px 2px;
@@ -1351,7 +1359,8 @@ html.daylight .avatar-sage {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
+  flex-shrink: 0;
 }
 
 .visitors-pill {
@@ -1587,23 +1596,25 @@ html.daylight .avatar-sage {
   .kbd-hint {
     display: inline;
   }
+
+  .nav-actions {
+    gap: 8px;
+  }
 }
 
-@media (max-width: 1359px) and (min-width: 1060px) {
+@media (max-width: 1359px) and (min-width: 1120px) {
   .nav-actions {
     gap: 6px;
   }
 
-  .nav-cta-pill {
-    padding: 6px 8px;
-    font-size: 0.68rem;
-    letter-spacing: 0.9px;
+  .nav-icon-btn {
+    height: 34px;
+    min-width: 34px;
+    padding: 0 7px;
   }
 
-  .nav-icon-btn {
-    height: 32px;
-    min-width: 32px;
-    padding: 0 7px;
+  .profile-pill {
+    height: 34px;
   }
 }
 
@@ -1615,13 +1626,15 @@ html.daylight .avatar-sage {
   display: inline-flex;
 }
 
-@media (min-width: 1060px) {
-  .desktop-only {
-    display: inline-flex;
-  }
-
+@media (min-width: 1120px) {
   .mobile-only {
     display: none;
+  }
+}
+
+@media (min-width: 1360px) {
+  .desktop-only {
+    display: inline-flex;
   }
 }
 
@@ -2208,8 +2221,8 @@ html.daylight .mq-cat {
   }
 
   .continue-name {
-    font-size: clamp(0.98rem, 1.12vw, 1.24rem);
-    white-space: nowrap;
+    font-size: clamp(0.9rem, 1.04vw, 1.2rem);
+    line-height: 1.04;
   }
 
   #hero .rail-arrow {
@@ -3293,24 +3306,56 @@ html.daylight .skill-stage {
 
 @media (min-width: 1180px) {
   .spotlight-tabs {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   }
 }
 
 .spotlight-tab {
   position: relative;
+  overflow: hidden;
   flex: 0 0 auto;
   min-width: 0;
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 12px;
+  padding: 10px 12px 12px;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--bg-elevated);
   text-align: left;
   color: var(--muted);
   transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.spotlight-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  background: var(--accent);
+  transform-origin: left center;
+  animation: origAutoBar 4.5s linear both;
+}
+
+.spotlight-tabs.is-paused .spotlight-tab.active::after {
+  animation-play-state: paused;
+}
+
+.spotlight-tabs.is-auto-off .spotlight-tab.active::after {
+  animation: none;
+  transform: scaleX(1);
+}
+
+@keyframes origAutoBar {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
 }
 
 html.daylight .spotlight-tab {
@@ -3683,7 +3728,9 @@ html.daylight .spotlight-detail {
     margin-bottom: 11px;
   }
 
-  /* 6 Originals Bento Grid (3 x 2) & Filtered 2 or 4 cards: Symmetrical 2-up rows */
+  /* 7 Originals Bento Grid (2 + 2 + 3) & Filtered 2 or 4 cards: Zero orphan rows */
+  .originals-rail.grid-mode .original-card:first-child:nth-last-child(7),
+  .originals-rail.grid-mode .original-card:first-child:nth-last-child(7) ~ .original-card:nth-child(-n+4),
   .originals-rail.grid-mode .original-card:first-child:nth-last-child(4),
   .originals-rail.grid-mode .original-card:first-child:nth-last-child(4)~.original-card,
   .originals-rail.grid-mode .original-card:first-child:nth-last-child(2),
@@ -5306,6 +5353,7 @@ html.daylight .matrix-grid {
   .intro-lens-flare,
   .text-shimmer,
   .season-tab.active::after,
+  .spotlight-tab.active::after,
   .hero-marquee-track {
     animation: none !important;
   }

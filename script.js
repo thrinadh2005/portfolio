@@ -1,6 +1,6 @@
 /* ==========================================================================
    ADABALA VENKATA THRINADH — Interactive Portfolio Engine & Motion FX
-   Curated strictly around the 6 flagship projects, Cybersecurity focus & verified certs
+   Curated strictly around the 7 flagship projects, Cybersecurity focus & verified certs
    ========================================================================== */
 
 (() => {
@@ -37,7 +37,7 @@
     { id: 'full-story', ep: 'EPISODE 01', wm: 'CV', title: 'THE FULL STORY', sub: 'Screenplay & PDF Resume', tone: 'violet' },
     { id: 'moments', ep: 'EPISODE 02', wm: '★', title: 'TOP MOMENTS', sub: '1st Prize & Credentials', tone: 'crimson' },
     { id: 'skills', ep: 'EPISODE 03', wm: '{}', title: 'MY SKILL UNIVERSE', sub: 'Streamlined Core Stack', tone: 'blue' },
-    { id: 'originals', ep: 'EPISODE 04', wm: '06', title: 'ORIGINALS', sub: '6 Flagship Builds', tone: 'crimson' },
+    { id: 'originals', ep: 'EPISODE 04', wm: '07', title: 'ORIGINALS', sub: '7 Flagship Builds', tone: 'crimson' },
     { id: 'about', ep: 'EPISODE 05', wm: '01', title: 'ABOUT ME', sub: 'The Pilot & Focus', tone: 'gold' },
     { id: 'journey', ep: 'EPISODE 06', wm: 'S4', title: 'MY JOURNEY', sub: '5 Seasons Timeline', tone: 'blue' }
   ];
@@ -120,7 +120,7 @@
       meta: 'Python & Java',
       sub: 'Core languages powering projects & problem solving',
       skills: [
-        { mono: 'PY', name: 'Python', primary: true, xref: 'GreenFleet Quantum (SIH 2026) & GVPCE Ideathon 1st Prize' },
+        { mono: 'PY', name: 'Python', primary: true, xref: 'FetalGuard AI, GreenFleet Quantum (SIH 2026) & GVPCE Ideathon 1st Prize' },
         { mono: 'JV', name: 'Java', primary: false, xref: 'OOP, Data Structures & Core Problem Solving' }
       ]
     },
@@ -130,7 +130,7 @@
       meta: 'React & Serverless PWAs',
       sub: 'Modern frontend interfaces & offline-ready web apps',
       skills: [
-        { mono: 'RC', name: 'React', primary: true, xref: 'ClipMind AI, GMRIT Academic Portal, Teachers\' Day & STEPCONE 2027' },
+        { mono: 'RC', name: 'React', primary: true, xref: 'FetalGuard AI, ClipMind AI, GMRIT Academic Portal, Teachers\' Day & STEPCONE 2027' },
         { mono: 'PWA', name: 'Serverless PWAs', primary: false, xref: 'GMRIT Academic Portal (gmritmarks.vercel.app • 2,721+ users)' }
       ]
     },
@@ -140,7 +140,7 @@
       meta: 'MongoDB, MySQL & AWS',
       sub: 'Databases & cloud architecture across builds',
       skills: [
-        { mono: 'MG', name: 'MongoDB', primary: true, xref: 'Sri Lalitamba Nursery POS & MongoDB Credly Certified' },
+        { mono: 'MG', name: 'MongoDB', primary: true, xref: 'FetalGuard AI, Sri Lalitamba Nursery POS & MongoDB Credly Certified' },
         { mono: 'MY', name: 'MySQL', primary: false, xref: 'STEPCONE 2027 Portal & Relational SQL Architecture' },
         { mono: 'AWS', name: 'AWS Cloud Foundations', primary: false, xref: 'AWS Academy Graduate (20h)' }
       ]
@@ -149,15 +149,15 @@
       id: 'ai-quantum',
       name: 'AI & QUANTUM',
       meta: 'GenAI, NLP & NISQ ML',
-      sub: 'AI video intelligence & quantum-classical optimization',
+      sub: 'AI clinical & video intelligence + quantum-classical optimization',
       skills: [
-        { mono: 'GEN', name: 'Generative AI & NLP', primary: true, xref: 'ClipMind AI (Infosys 7.0) & NPTEL Elite Silver (81%)' },
+        { mono: 'GEN', name: 'Generative AI & NLP', primary: true, xref: 'FetalGuard AI (Explainable LLM Reports), ClipMind AI (Infosys 7.0) & NPTEL Elite Silver (81%)' },
         { mono: 'QML', name: 'Quantum ML (NISQ)', primary: false, xref: 'GreenFleet Quantum (SIH 2026) & GVPCE Ideathon 1st Prize' }
       ]
     }
   ];
 
-  // Exactly the 6 curated projects
+  // Exactly the 7 curated projects
   const ORIGINALS = [
     {
       id: 'greenfleet-quantum',
@@ -174,6 +174,23 @@
       highlights: [
         'Led Team SeaSync (ID: 178694) under Clean & Green Maritime Tech.',
         'Optimizes fuel consumption & vessel emission routes.'
+      ]
+    },
+    {
+      id: 'fetalguard-ai',
+      cat: 'quantum-research',
+      catLabel: 'CLINICAL AI • REAL-TIME CDSS',
+      year: '2026',
+      theme: 'crimson',
+      wm: 'radar',
+      title: 'FETALGUARD AI',
+      summary: 'Real-time clinical fetal health monitoring system classifying live CTG telemetry with hybrid CNN-BiLSTM, Tabular GAN & explainable AI reports.',
+      stack: ['Python', 'React', 'Generative AI & NLP', 'MongoDB'],
+      image: 'assets/images/fetalguard-preview.webp',
+      github: 'https://github.com/thrinadh2005/FatalGuard',
+      highlights: [
+        'Multi-bed OB-GYN Central Station with live FHR/UC telemetry & FIGO risk triage (95.8% accuracy, 96.1% pathological recall).',
+        'Integrates Tabular GAN augmentation, explainable LLM clinical reporting & HL7 FHIR R4 interoperability export.'
       ]
     },
     {
@@ -347,6 +364,7 @@
     certCat: 'all',
     projCat: 'all',
     originalsMode: 'spotlight',
+    originalsAuto: true,
     spotlightIdx: 0,
     skillCat: 'cybersecurity',
     seasonIdx: 0,
@@ -406,8 +424,8 @@
     const sun = $('#theme-icon-sun');
     const moon = $('#theme-icon-moon');
     if (sun && moon) {
-      sun.hidden = isLight;
-      moon.hidden = !isLight;
+      sun.toggleAttribute('hidden', isLight);
+      moon.toggleAttribute('hidden', !isLight);
     }
   }
 
@@ -648,10 +666,10 @@
       },
       {
         id: 'originals',
-        title: '6 CURATED ORIGINALS',
-        copy: '6 flagship builds: GreenFleet Quantum, ClipMind AI, Lalitamba Nursery POS, GMRIT Marks PWA, Teachers’ Day & STEPCONE 2027.',
-        voice: 'Here are all 6 Curated Originals: GreenFleet Quantum maritime routing, ClipMind AI video summarization, Sri Lalitamba Nursery POS, the 2,721-user GMRIT Marks PWA, GMRIT CSE Teachers’ Day Platform, and STEPCONE 2027 Portal.',
-        ms: 6600
+        title: '7 CURATED ORIGINALS',
+        copy: '7 flagship builds: GreenFleet Quantum, FetalGuard AI, ClipMind AI, Lalitamba Nursery POS, GMRIT Marks PWA, Teachers’ Day & STEPCONE 2027.',
+        voice: 'Here are all 7 Curated Originals: GreenFleet Quantum maritime routing, FetalGuard AI real-time clinical fetal monitoring, ClipMind AI video summarization, Sri Lalitamba Nursery POS, the 2,721-user GMRIT Marks PWA, GMRIT CSE Teachers’ Day Platform, and STEPCONE 2027 Portal.',
+        ms: 7000
       },
       {
         id: 'journey',
@@ -1066,7 +1084,41 @@
     attachSpotlightEffects(gridEl);
   }
 
-  // ---------------- ORIGINALS (SIDE-IMAGE SPOTLIGHT + EDITORIAL GRID) ----------------
+  // ---------------- ORIGINALS (SIDE-IMAGE SPOTLIGHT + AUTO-SCROLL + EDITORIAL GRID) ----------------
+  let originalsAutoTimer = null;
+  let originalsHoverPaused = false;
+  let activeSpotlightAdvance = null;
+
+  function syncOriginalsAutoUI() {
+    const autoBtn = $('#toggle-originals-auto');
+    const tabsEl = $('#originals-spotlight .spotlight-tabs');
+    const isSpotlight = state.originalsMode === 'spotlight';
+    if (autoBtn) {
+      autoBtn.hidden = !isSpotlight;
+      autoBtn.setAttribute('aria-pressed', String(state.originalsAuto));
+      autoBtn.innerHTML = state.originalsAuto ? '&#10074;&#10074; Auto' : '&#9654; Auto';
+    }
+    if (tabsEl) {
+      tabsEl.classList.toggle('is-auto-off', !state.originalsAuto);
+      tabsEl.classList.toggle('is-paused', !state.originalsAuto || originalsHoverPaused);
+    }
+  }
+
+  function restartOriginalsAutoTimer() {
+    clearInterval(originalsAutoTimer);
+    originalsAutoTimer = null;
+    if (!state.originalsAuto || state.originalsMode !== 'spotlight' || prefersReducedMotion()) return;
+    originalsAutoTimer = setInterval(() => {
+      const origSec = $('#originals');
+      const modalOpen = Boolean($('.modal-backdrop:not([hidden])'));
+      if (!origSec || modalOpen || originalsHoverPaused || !state.originalsAuto || state.originalsMode !== 'spotlight') return;
+      const rect = origSec.getBoundingClientRect();
+      const visible = rect.top < window.innerHeight * 0.88 && rect.bottom > window.innerHeight * 0.12;
+      if (!visible) return;
+      if (typeof activeSpotlightAdvance === 'function') activeSpotlightAdvance();
+    }, 4500);
+  }
+
   function renderSpotlightDetailHTML(p) {
     return `
       <div>
@@ -1161,6 +1213,7 @@
       `;
 
       const stageFrame = $('#spot-stage-frame', spotlightEl);
+      const tabsWrap = $('.spotlight-tabs', spotlightEl);
       const openActiveProject = () => {
         const proj = list[state.spotlightIdx];
         if (proj) openProjectModal(proj.id);
@@ -1173,7 +1226,7 @@
         }
       });
 
-      const selectSpotlight = (idx) => {
+      const selectSpotlight = (idx, fromAuto = false) => {
         const nextIdx = ((idx % list.length) + list.length) % list.length;
         if (nextIdx === state.spotlightIdx) return;
         state.spotlightIdx = nextIdx;
@@ -1182,11 +1235,24 @@
         $$('.spotlight-stage-img', spotlightEl).forEach((img, i) => {
           img.classList.toggle('is-active', i === nextIdx);
         });
-        $$('.spotlight-tab', spotlightEl).forEach((tab, i) => {
+        const allTabs = $$('.spotlight-tab', spotlightEl);
+        allTabs.forEach((tab, i) => {
           const on = i === nextIdx;
-          tab.classList.toggle('active', on);
+          tab.classList.remove('active');
+          if (on) {
+            void tab.offsetWidth;
+            tab.classList.add('active');
+          }
           tab.setAttribute('aria-selected', String(on));
         });
+
+        // Smoothly keep active tab visible inside horizontal mobile tab strip without scrolling the page vertically
+        const activeTab = allTabs[nextIdx];
+        if (tabsWrap && activeTab && tabsWrap.scrollWidth > tabsWrap.clientWidth) {
+          const targetLeft = activeTab.offsetLeft - (tabsWrap.clientWidth - activeTab.offsetWidth) * 0.5;
+          tabsWrap.scrollTo({ left: Math.max(0, targetLeft), behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+        }
+
         const counter = $('#spot-stage-counter', spotlightEl);
         const yearEl = $('#spot-stage-year', spotlightEl);
         if (counter) counter.innerHTML = `<strong>${String(nextIdx + 1).padStart(2, '0')}</strong> / ${totalStr}`;
@@ -1201,7 +1267,10 @@
           detailContent.classList.add('animate-swap');
           bindDetailActions();
         }
+        if (!fromAuto) restartOriginalsAutoTimer();
       };
+
+      activeSpotlightAdvance = () => selectSpotlight(state.spotlightIdx + 1, true);
 
       const bindDetailActions = () => {
         const root = $('#spotlight-detail-content', spotlightEl);
@@ -1232,9 +1301,16 @@
         });
       });
 
+      syncOriginalsAutoUI();
+      restartOriginalsAutoTimer();
       attachSpotlightEffects(spotlightEl);
       return;
     }
+
+    activeSpotlightAdvance = null;
+    clearInterval(originalsAutoTimer);
+    originalsAutoTimer = null;
+    syncOriginalsAutoUI();
 
     rail.classList.add('grid-mode');
 
@@ -1291,6 +1367,38 @@
         renderOriginals();
       });
     });
+
+    const autoBtn = $('#toggle-originals-auto');
+    if (autoBtn) {
+      autoBtn.addEventListener('click', () => {
+        state.originalsAuto = !state.originalsAuto;
+        syncOriginalsAutoUI();
+        if (state.originalsAuto) {
+          restartOriginalsAutoTimer();
+          showToast('Originals auto-scroll resumed');
+        } else {
+          clearInterval(originalsAutoTimer);
+          originalsAutoTimer = null;
+          showToast('Originals auto-scroll paused');
+        }
+      });
+    }
+
+    const spotlightEl = $('#originals-spotlight');
+    if (spotlightEl) {
+      const pauseHover = () => {
+        originalsHoverPaused = true;
+        syncOriginalsAutoUI();
+      };
+      const resumeHover = () => {
+        originalsHoverPaused = false;
+        syncOriginalsAutoUI();
+      };
+      spotlightEl.addEventListener('mouseenter', pauseHover);
+      spotlightEl.addEventListener('mouseleave', resumeHover);
+      spotlightEl.addEventListener('focusin', pauseHover);
+      spotlightEl.addEventListener('focusout', resumeHover);
+    }
 
     const toggleBtn = $('#toggle-originals-view');
     if (toggleBtn) {
@@ -2212,7 +2320,7 @@
       }
       if (c.includes('explain projects') || c.includes('originals') || c.includes('show projects')) {
         navigateWithTransition('originals');
-        speakText('Thrinadh has 6 featured Originals: GreenFleet Quantum, ClipMind AI, Sri Lalitamba Nursery POS, GMRIT Academic Portal serving 2,721 users, GMRIT CSE Teachers Day Platform, and STEPCONE 2027 Portal.');
+        speakText('Thrinadh has 7 featured Originals: GreenFleet Quantum, FetalGuard AI, ClipMind AI, Sri Lalitamba Nursery POS, GMRIT Academic Portal serving 2,721 users, GMRIT CSE Teachers Day Platform, and STEPCONE 2027 Portal.');
         return;
       }
       if (c.includes('explain skills') || c.includes('skills')) {
@@ -2264,7 +2372,7 @@
       if (c.includes('filter all')) {
         $$('#project-filters .pill-btn').find(b => b.dataset.projCat === 'all')?.click();
         navigateWithTransition('originals');
-        speakText('Showing all 6 Originals.');
+        speakText('Showing all 7 Originals.');
         return;
       }
       if (c.includes('open github')) {
