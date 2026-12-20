@@ -1066,7 +1066,7 @@
     attachSpotlightEffects(gridEl);
   }
 
-  // ---------------- ORIGINALS (WIDE-STAGE SPOTLIGHT + EDITORIAL GRID) ----------------
+  // ---------------- ORIGINALS (SIDE-IMAGE SPOTLIGHT + EDITORIAL GRID) ----------------
   function renderSpotlightDetailHTML(p) {
     return `
       <div>
@@ -1085,10 +1085,16 @@
         <div class="orig-stack">
           ${p.stack.map(st => `<span>${st}</span>`).join('')}
         </div>
-        <div class="orig-actions">
-          <button type="button" class="orig-btn-main" data-open-proj="${p.id}">&#9654; Episode Details</button>
-          ${p.live ? `<a class="orig-btn-link" href="${p.live}" target="_blank" rel="noopener noreferrer">Live &#8599;</a>` : ''}
-          ${p.github ? `<a class="orig-btn-link" href="${p.github}" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>` : ''}
+        <div class="spotlight-actions-row">
+          <div class="orig-actions">
+            <button type="button" class="orig-btn-main" data-open-proj="${p.id}">&#9654; Episode Details</button>
+            ${p.live ? `<a class="orig-btn-link" href="${p.live}" target="_blank" rel="noopener noreferrer">Live &#8599;</a>` : ''}
+            ${p.github ? `<a class="orig-btn-link" href="${p.github}" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>` : ''}
+          </div>
+          <div class="spotlight-step-nav" aria-label="Switch project">
+            <button type="button" class="spotlight-step-btn" data-spot-step="-1" aria-label="Previous project">&#8249;</button>
+            <button type="button" class="spotlight-step-btn" data-spot-step="1" aria-label="Next project">&#8250;</button>
+          </div>
         </div>
       </div>
     `;
@@ -1121,30 +1127,17 @@
       const totalStr = String(list.length).padStart(2, '0');
 
       spotlightEl.innerHTML = `
-        <div class="spotlight-stage-frame" id="spot-stage-frame" role="button" tabindex="0" aria-label="Inspect ${cur.title} details">
+        <div class="spotlight-tabs" role="tablist" aria-label="Select flagship project">
           ${list.map((p, i) => `
-            <img src="${p.image}" alt="${p.title} preview" class="spotlight-stage-img${i === activeIdx ? ' is-active' : ''}" data-spot-img="${i}" decoding="async">
+            <button type="button" class="spotlight-tab${i === activeIdx ? ' active' : ''}" role="tab" aria-selected="${i === activeIdx}" data-spot-idx="${i}">
+              <span class="s-dot" aria-hidden="true"></span>
+              <span class="s-num">${String(i + 1).padStart(2, '0')}.</span>
+              <span class="s-name">${p.title}</span>
+            </button>
           `).join('')}
-          <div class="spotlight-stage-scrim" aria-hidden="true"></div>
-          <div class="spotlight-stage-meta">
-            <span class="spotlight-stage-pill" id="spot-stage-counter"><strong>${String(activeIdx + 1).padStart(2, '0')}</strong> / ${totalStr} &bull; ${cur.catLabel}</span>
-            <span class="spotlight-stage-pill" id="spot-stage-year">${cur.year}</span>
-          </div>
-          <span class="spotlight-stage-inspect">Inspect Build &#8599;</span>
         </div>
 
-        <div class="spotlight-stage-row">
-          <div class="spotlight-tabs" role="tablist" aria-label="Select flagship project">
-            ${list.map((p, i) => `
-              <button type="button" class="spotlight-tab${i === activeIdx ? ' active' : ''}" role="tab" aria-selected="${i === activeIdx}" data-spot-idx="${i}">
-                <span class="s-dot" aria-hidden="true"></span>
-                <span class="s-num">${String(i + 1).padStart(2, '0')}.</span>
-                <span class="s-name">${p.title}</span>
-                <span class="s-year">${p.year}</span>
-              </button>
-            `).join('')}
-          </div>
-
+        <div class="spotlight-split-stage">
           <div class="spotlight-detail spotlight-card" id="spotlight-detail-panel">
             <span class="s-corner tl" aria-hidden="true"></span>
             <span class="s-corner tr" aria-hidden="true"></span>
@@ -1152,14 +1145,20 @@
             <span class="s-corner br" aria-hidden="true"></span>
             <div id="spotlight-detail-content">${renderSpotlightDetailHTML(cur)}</div>
           </div>
+
+          <div class="spotlight-stage-frame" id="spot-stage-frame" role="button" tabindex="0" aria-label="Inspect ${cur.title} details">
+            ${list.map((p, i) => `
+              <img src="${p.image}" alt="${p.title} preview" class="spotlight-stage-img${i === activeIdx ? ' is-active' : ''}" data-spot-img="${i}" decoding="async">
+            `).join('')}
+            <div class="spotlight-stage-scrim" aria-hidden="true"></div>
+            <div class="spotlight-stage-meta">
+              <span class="spotlight-stage-pill" id="spot-stage-counter"><strong>${String(activeIdx + 1).padStart(2, '0')}</strong> / ${totalStr}</span>
+              <span class="spotlight-stage-pill" id="spot-stage-year">${cur.year}</span>
+            </div>
+            <span class="spotlight-stage-inspect">Inspect Build &#8599;</span>
+          </div>
         </div>
       `;
-
-      const bindDetailAction = () => {
-        const openBtn = $('[data-open-proj]', $('#spotlight-detail-content'));
-        openBtn?.addEventListener('click', () => openProjectModal(openBtn.dataset.openProj));
-      };
-      bindDetailAction();
 
       const stageFrame = $('#spot-stage-frame', spotlightEl);
       const openActiveProject = () => {
@@ -1190,7 +1189,7 @@
         });
         const counter = $('#spot-stage-counter', spotlightEl);
         const yearEl = $('#spot-stage-year', spotlightEl);
-        if (counter) counter.innerHTML = `<strong>${String(nextIdx + 1).padStart(2, '0')}</strong> / ${totalStr} &bull; ${proj.catLabel}`;
+        if (counter) counter.innerHTML = `<strong>${String(nextIdx + 1).padStart(2, '0')}</strong> / ${totalStr}`;
         if (yearEl) yearEl.textContent = proj.year;
         stageFrame?.setAttribute('aria-label', `Inspect ${proj.title} details`);
 
@@ -1200,20 +1199,31 @@
           void detailContent.offsetWidth;
           detailContent.innerHTML = renderSpotlightDetailHTML(proj);
           detailContent.classList.add('animate-swap');
-          bindDetailAction();
+          bindDetailActions();
         }
       };
+
+      const bindDetailActions = () => {
+        const root = $('#spotlight-detail-content', spotlightEl);
+        if (!root) return;
+        const openBtn = $('[data-open-proj]', root);
+        openBtn?.addEventListener('click', () => openProjectModal(openBtn.dataset.openProj));
+        $$('[data-spot-step]', root).forEach(btn => {
+          btn.addEventListener('click', () => selectSpotlight(state.spotlightIdx + Number(btn.dataset.spotStep)));
+        });
+      };
+      bindDetailActions();
 
       const tabs = $$('.spotlight-tab', spotlightEl);
       tabs.forEach((tab, i) => {
         tab.addEventListener('click', () => selectSpotlight(i));
         tab.addEventListener('keydown', (e) => {
-          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
             e.preventDefault();
             const next = (i + 1) % list.length;
             selectSpotlight(next);
             tabs[next]?.focus();
-          } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+          } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
             e.preventDefault();
             const prev = (i - 1 + list.length) % list.length;
             selectSpotlight(prev);
@@ -2608,28 +2618,6 @@
     syncOnScroll();
   }
 
-  // ---------------- RISING FOOTER WORDMARK & BACK TO TOP ----------------
-  function initFinaleWordmark() {
-    const wm = $('#finale-wordmark');
-    if (wm) {
-      if (prefersReducedMotion() || !('IntersectionObserver' in window)) {
-        wm.classList.add('is-visible');
-      } else {
-        const obs = new IntersectionObserver((entries) => {
-          if (entries[0]?.isIntersecting) {
-            wm.classList.add('is-visible');
-            obs.unobserve(wm);
-          }
-        }, { threshold: 0.12 });
-        obs.observe(wm);
-      }
-    }
-
-    $('#back-to-top-btn')?.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
-    });
-  }
-
   function initYear() {
     const yearEl = $('#year');
     if (yearEl) yearEl.textContent = String(new Date().getFullYear());
@@ -2660,7 +2648,6 @@
     initSkillsMesh();
     initWordReveal();
     initPrinciplesBands();
-    initFinaleWordmark();
     initVisitorCounter();
     initBackgroundMusic();
     initVoiceControl();
